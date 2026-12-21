@@ -1,0 +1,831 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero_NhqhBY": {
+      "type": "hero",
+      "blocks": {
+        "text_TWXkdn": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><strong>STOP LETTING YOUR MIND HOLD BACK YOUR GAME.</strong></h2>",
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground-heading)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_VAq6eb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Build confidence under pressure, bounce back from mistakes, and take your game to the next level with professional basketball coaching.</p>",
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "button_cU8kPN": {
+          "type": "button",
+          "name": "t:names.button",
+          "settings": {
+            "label": "Explore Coaching",
+            "link": "#gamma-coaching",
+            "open_in_new_tab": false,
+            "style_class": "button",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_TWXkdn",
+        "text_VAq6eb",
+        "button_cU8kPN"
+      ],
+      "custom_css": [],
+      "name": "t:names.hero",
+      "settings": {
+        "media_type_1": "image",
+        "image_1": "shopify://shop_images/Empty_Gym_at_Golden_Hour.png",
+        "media_type_2": "image",
+        "stack_media_on_mobile": false,
+        "custom_mobile_media": false,
+        "media_type_1_mobile": "image",
+        "media_type_2_mobile": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "large",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-5",
+        "toggle_overlay": true,
+        "overlay_color": "#00000026",
+        "overlay_style": "gradient",
+        "gradient_direction": "to top",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "custom_liquid_6AnEF8": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "<style>\n  .gamma-credentials {\n    background: #ffffff;\n    width: 100%;\n    padding: 18px 20px;\n    box-sizing: border-box;\n  }\n\n  .gamma-credentials-grid {\n    max-width: 1200px;\n    margin: 0 auto;\n    display: grid;\n    grid-template-columns: repeat(4, minmax(0, 1fr));\n    gap: 20px;\n    align-items: center;\n    text-align: center;\n  }\n\n  .gamma-credential h3 {\n    font-family: inherit;\n    font-size: 22px !important;\n    font-weight: 700;\n    line-height: 1.15;\n    letter-spacing: -0.02em;\n    color: #171717;\n    margin: 0 0 5px;\n  }\n\n  .gamma-credential p {\n    font-family: inherit;\n    font-size: 13px;\n    font-weight: 400;\n    line-height: 1.35;\n    letter-spacing: 0.01em;\n    color: #737d90;\n    margin: 0;\n  }\n\n  @media (max-width: 749px) {\n    .gamma-credentials {\n      padding: 22px 14px;\n    }\n\n    .gamma-credentials-grid {\n      grid-template-columns: repeat(2, minmax(0, 1fr));\n      column-gap: 14px;\n      row-gap: 24px;\n    }\n\n    .gamma-credential h3 {\n      font-size: 20px !important;\n      margin-bottom: 5px;\n    }\n\n    .gamma-credential p {\n      font-size: 12px;\n      line-height: 1.4;\n    }\n  }\n</style>\n\n<div class=\"gamma-credentials\">\n  <div class=\"gamma-credentials-grid\">\n\n    <div class=\"gamma-credential\">\n      <h3>PRO</h3>\n      <p>International Basketball Player</p>\n    </div>\n\n    <div class=\"gamma-credential\">\n      <h3>2× MVP</h3>\n      <p>Professional Level</p>\n    </div>\n\n    <div class=\"gamma-credential\">\n      <h3>NATIONAL</h3>\n      <p>Champion</p>\n    </div>\n\n    <div class=\"gamma-credential\">\n      <h3>NLP</h3>\n      <p>Certified Coach</p>\n    </div>\n\n  </div>\n</div>",
+        "color_scheme": "scheme-ce2f9b28-fe77-4373-ac0c-6b75803d85bb",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "custom_liquid_qMCiwT": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "<div id=\"gamma-coaching\"></div>\n\n<style>\n  .gamma-offers {\n    background: #050608;\n    color: #ffffff;\n    padding: 38px 20px 42px;\n    font-family: inherit;\n  }\n\n  .gamma-offers * {\n    box-sizing: border-box;\n  }\n\n  .gamma-offers-inner {\n    max-width: 1200px;\n    margin: 0 auto;\n  }\n\n  .gamma-offers-label {\n    color: #ed7937;\n    font-size: 11px;\n    font-weight: 700;\n    letter-spacing: 1.5px;\n    text-transform: uppercase;\n    margin: 0 0 8px;\n  }\n\n  .gamma-offers-title {\n    color: #ffffff;\n    font-size: clamp(23px, 3vw, 30px);\n    font-weight: 800;\n    line-height: 1.15;\n    letter-spacing: -0.5px;\n    margin: 0 0 26px;\n  }\n\n  .gamma-offers-grid {\n    display: grid;\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n    gap: 20px;\n    align-items: stretch;\n  }\n\n  .gamma-offer-card {\n    display: flex;\n    flex-direction: column;\n    background: #f6f8fb;\n    color: #121417;\n    border: 1px solid #e1e4e8;\n    border-radius: 5px;\n    padding: 23px 21px;\n    min-width: 0;\n  }\n\n  .gamma-offer-card.featured {\n    background: #101114;\n    color: #ffffff;\n    border: 1px solid #ed7937;\n  }\n\n  .gamma-offer-category {\n    color: #e87333;\n    font-size: 10px;\n    font-weight: 800;\n    letter-spacing: 1px;\n    text-transform: uppercase;\n    margin: 0 0 14px;\n  }\n\n  .gamma-offer-name {\n    font-size: clamp(17px, 1.8vw, 21px);\n    font-weight: 800;\n    line-height: 1.2;\n    letter-spacing: -0.4px;\n    margin: 0 0 12px;\n    color: inherit;\n  }\n\n  .gamma-offer-price {\n    font-size: 29px;\n    font-weight: 800;\n    line-height: 1.1;\n    letter-spacing: -0.5px;\n    margin: 0 0 4px;\n    color: inherit;\n  }\n\n  .gamma-offer-price.location {\n    font-size: 14px;\n    letter-spacing: 0;\n    line-height: 1.4;\n    margin: 5px 0 8px;\n  }\n\n  .gamma-offer-duration {\n    color: #8993a5;\n    font-size: 12px;\n    line-height: 1.5;\n    margin: 0;\n  }\n\n  .gamma-offer-availability {\n    color: #747b86;\n    font-size: 11.5px;\n    line-height: 1.6;\n    margin: 9px 0 0;\n  }\n\n  .gamma-offer-availability strong {\n    color: #34383e;\n    font-weight: 800;\n  }\n\n  .gamma-offer-card.featured .gamma-offer-availability {\n    color: #a4a7af;\n  }\n\n  .gamma-offer-card.featured .gamma-offer-availability strong {\n    color: #e8e9ed;\n  }\n\n  .gamma-offer-divider {\n    border: 0;\n    border-top: 1px solid rgba(100,110,125,.14);\n    margin: 18px 0;\n  }\n\n  .gamma-offer-card.featured .gamma-offer-divider {\n    border-color: rgba(255,255,255,.13);\n  }\n\n  .gamma-offer-headline {\n    color: inherit;\n    font-size: 15px;\n    font-weight: 800;\n    line-height: 1.35;\n    margin: 0 0 9px;\n  }\n\n  .gamma-offer-description {\n    color: #747b86;\n    font-size: 12px;\n    line-height: 1.6;\n    margin: 0 0 15px;\n  }\n\n  .gamma-offer-card.featured .gamma-offer-description {\n    color: #a4a7af;\n  }\n\n  .gamma-offer-detail {\n    color: #747b86;\n    font-size: 11.5px;\n    line-height: 1.6;\n    margin: 0 0 10px;\n  }\n\n  .gamma-offer-detail strong {\n    color: #34383e;\n    font-weight: 800;\n  }\n\n  .gamma-offer-card.featured .gamma-offer-detail {\n    color: #a4a7af;\n  }\n\n  .gamma-offer-card.featured .gamma-offer-detail strong {\n    color: #e8e9ed;\n  }\n\n  .gamma-offer-button {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    min-height: 42px;\n    padding: 11px 10px;\n    margin-top: auto;\n    background: #101114;\n    color: #ffffff !important;\n    text-align: center;\n    text-decoration: none;\n    font-size: 12px;\n    font-weight: 800;\n    line-height: 1.3;\n    border-radius: 3px;\n    transition: opacity .2s ease;\n  }\n\n  .gamma-offer-button:hover {\n    opacity: .85;\n  }\n\n  .gamma-offer-card.featured .gamma-offer-button {\n    background: #ed7937;\n    color: #101114 !important;\n  }\n\n  .gamma-offer-spacer {\n    flex-grow: 1;\n    min-height: 15px;\n  }\n\n  @media (max-width: 800px) {\n    .gamma-offers {\n      padding: 30px 16px 35px;\n    }\n\n    .gamma-offers-title {\n      font-size: 24px;\n      margin-bottom: 19px;\n    }\n\n    .gamma-offers-grid {\n      grid-template-columns: 1fr;\n      gap: 12px;\n      max-width: 480px;\n      margin: 0 auto;\n    }\n\n    .gamma-offer-card {\n      padding: 20px;\n    }\n\n    .gamma-offer-category {\n      margin-bottom: 10px;\n    }\n\n    .gamma-offer-name {\n      font-size: 20px;\n      margin-bottom: 10px;\n    }\n\n    .gamma-offer-price {\n      font-size: 27px;\n    }\n\n    .gamma-offer-price.location {\n      font-size: 14px;\n    }\n\n    .gamma-offer-divider {\n      margin: 14px 0;\n    }\n\n    .gamma-offer-description {\n      margin-bottom: 11px;\n    }\n\n    .gamma-offer-detail {\n      margin-bottom: 8px;\n    }\n\n    .gamma-offer-spacer {\n      min-height: 9px;\n    }\n  }\n</style>\n\n<section class=\"gamma-offers\">\n  <div class=\"gamma-offers-inner\">\n\n    <p class=\"gamma-offers-label\">\n      GAMMA BY RHYTHM | PRIVATE COACHING\n    </p>\n\n    <h2 class=\"gamma-offers-title\">\n      CHOOSE YOUR NEXT LEVEL.\n    </h2>\n\n    <div class=\"gamma-offers-grid\">\n\n      <!-- CARD 01: MENTAL PERFORMANCE -->\n      <article class=\"gamma-offer-card\">\n\n        <p class=\"gamma-offer-category\">\n          01 — MENTAL PERFORMANCE\n        </p>\n\n        <h3 class=\"gamma-offer-name\">\n          The Mental Performance Reset\n        </h3>\n\n        <p class=\"gamma-offer-price\">$79</p>\n\n        <p class=\"gamma-offer-duration\">\n          45-Minute Private Virtual Coaching\n        </p>\n\n        <hr class=\"gamma-offer-divider\">\n\n        <h4 class=\"gamma-offer-headline\">\n          Stop letting one mistake affect your next play.\n        </h4>\n\n        <p class=\"gamma-offer-description\">\n          Build a personal mental reset routine to regain\n          focus and respond with confidence.\n        </p>\n\n        <p class=\"gamma-offer-detail\">\n          <strong>Best For:</strong>\n          Athletes struggling with mistakes,\n          overthinking, or confidence.\n        </p>\n\n        <p class=\"gamma-offer-detail\">\n          <strong>Includes:</strong>\n          45-minute private session + personalized\n          GAMMA Performance Protocol.\n        </p>\n\n        <div class=\"gamma-offer-spacer\"></div>\n\n        <a class=\"gamma-offer-button\"\n           href=\"https://gammabyrhythm.com/products/the-mental-performance-reset-1-1-coaching\">\n          Book Your Reset →\n        </a>\n\n      </article>\n\n      <!-- CARD 02: STRUCTURED DEVELOPMENT -->\n      <article class=\"gamma-offer-card featured\">\n\n        <p class=\"gamma-offer-category\">\n          02 — STRUCTURED DEVELOPMENT\n        </p>\n\n        <h3 class=\"gamma-offer-name\">\n          The GAMMA 4-Week Blueprint\n        </h3>\n\n        <p class=\"gamma-offer-price\">$399</p>\n\n        <p class=\"gamma-offer-duration\">\n          Personalized 4-Week Development Experience\n        </p>\n\n        <hr class=\"gamma-offer-divider\">\n\n        <h4 class=\"gamma-offer-headline\">\n          Stop guessing what to work on.\n        </h4>\n\n        <p class=\"gamma-offer-description\">\n          Get a personalized four-week development plan\n          with clear priorities, weekly assignments,\n          and coaching support.\n        </p>\n\n        <p class=\"gamma-offer-detail\">\n          <strong>Best For:</strong>\n          Athletes needing structure, direction,\n          and accountability.\n        </p>\n\n        <p class=\"gamma-offer-detail\">\n          <strong>Includes:</strong>\n          60-minute strategy session + 4-week Blueprint\n          + 4-week Mentorship Vault access\n          + 20-minute progress check-in.\n        </p>\n\n        <div class=\"gamma-offer-spacer\"></div>\n\n        <a class=\"gamma-offer-button\"\n           href=\"https://gammabyrhythm.com/products/the-gamma-4-week-blueprint-1-1-coaching\">\n          Get Your Blueprint →\n        </a>\n\n      </article>\n\n      <!-- CARD 03: RECRUITING GUIDANCE -->\n      <article class=\"gamma-offer-card\">\n\n        <p class=\"gamma-offer-category\">\n          03 — RECRUITING GUIDANCE\n        </p>\n\n        <h3 class=\"gamma-offer-name\">\n          The GAMMA Recruiting Playbook\n        </h3>\n\n        <p class=\"gamma-offer-price\">$275</p>\n\n        <p class=\"gamma-offer-duration\">\n          60-Minute Private Virtual Recruiting Session\n        </p>\n\n        <hr class=\"gamma-offer-divider\">\n\n        <h4 class=\"gamma-offer-headline\">\n          Navigate recruiting with confidence.\n        </h4>\n\n        <p class=\"gamma-offer-description\">\n          Get personalized guidance to evaluate college\n          offers, prepare for campus visits, and make\n          informed decisions about your future.\n        </p>\n\n        <p class=\"gamma-offer-detail\">\n          <strong>Best For:</strong>\n          Athletes and parents comparing college offers,\n          preparing for visits, or navigating\n          recruiting decisions.\n        </p>\n\n        <p class=\"gamma-offer-detail\">\n          <strong>Includes:</strong>\n          60-minute private strategy session +\n          personalized recruiting guidance +\n          complimentary 45-minute follow-up if needed.\n        </p>\n\n        <div class=\"gamma-offer-spacer\"></div>\n\n        <a class=\"gamma-offer-button\"\n           href=\"https://gammabyrhythm.com/products/the-gamma-recruiting-playbook\">\n          Get Recruiting Guidance →\n        </a>\n\n      </article>\n\n      <!-- CARD 04: IN-PERSON TRAINING -->\n      <article class=\"gamma-offer-card featured\">\n\n        <p class=\"gamma-offer-category\">\n          04 — IN-PERSON TRAINING\n        </p>\n\n        <h3 class=\"gamma-offer-name\">\n          1:1 Basketball Training\n        </h3>\n\n        <p class=\"gamma-offer-price location\">\n          LOCATION-BASED PRICING\n        </p>\n\n        <p class=\"gamma-offer-duration\">\n          60-Minute Private In-Person Training\n        </p>\n\n        <p class=\"gamma-offer-availability\">\n          <strong>Seattle–Tacoma, WA</strong>\n          <span> · Available through December 17, 2026</span>\n        </p>\n\n        <hr class=\"gamma-offer-divider\">\n\n        <h4 class=\"gamma-offer-headline\">\n          Take your development onto the court.\n        </h4>\n\n        <p class=\"gamma-offer-description\">\n          Personalized, hands-on basketball training\n          designed to develop your skills and elevate\n          your on-court performance.\n        </p>\n\n        <p class=\"gamma-offer-detail\">\n          <strong>Best For:</strong>\n          Athletes needing to improve their individual\n          skills, technique, and on-court execution.\n        </p>\n\n        <p class=\"gamma-offer-detail\">\n          <strong>Includes:</strong>\n          60-minute private training session\n          with Coach Charles Elzie III.\n        </p>\n\n        <div class=\"gamma-offer-spacer\"></div>\n\n        <a class=\"gamma-offer-button\"\n           href=\"https://gammabyrhythm.com/collections/private-basketball-training\">\n          Explore Training Locations →\n        </a>\n\n      </article>\n\n    </div>\n  </div>\n</section>",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "media_with_content_CXjF9g": {
+      "type": "media-with-content",
+      "blocks": {
+        "media": {
+          "type": "_media-without-appearance",
+          "static": true,
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/GAMMA_Basketball_Gym_Portrait.png",
+            "link": "",
+            "video_loop": true,
+            "video_autoplay": false,
+            "image_position": "cover",
+            "video_position": "cover"
+          },
+          "blocks": {}
+        },
+        "content": {
+          "type": "_content-without-appearance",
+          "static": true,
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "space-between",
+            "gap": 24
+          },
+          "blocks": {
+            "text_wk3d4j": {
+              "type": "text",
+              "name": "t:names.caption",
+              "settings": {
+                "text": "",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h6",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "group_yrtXfF": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "text_6DzAM7": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<p>MEET COACH CHARLES ELZIE III</p>",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h3",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_fh48Je": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Professional basketball player, National Champion, and NLP-certified coach. Charles brings international playing experience and championship-level knowledge to personalized coaching, helping athletes build confidence, strengthen their mindset, and develop with purpose.</p>",
+                    "width": "fit-content",
+                    "max_width": "narrow",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_6DzAM7",
+                "text_fh48Je"
+              ]
+            },
+            "button_xWapEQ": {
+              "type": "button",
+              "settings": {
+                "label": "EXPLORE HIS JOURNEY →",
+                "link": "https://gammabyrhythm.com/pages/pro-journey",
+                "open_in_new_tab": false,
+                "style_class": "button",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_wk3d4j",
+            "group_yrtXfF",
+            "button_xWapEQ"
+          ]
+        }
+      },
+      "name": "t:names.editorial",
+      "settings": {
+        "media_position": "left",
+        "media_width": "medium",
+        "media_height": "60svh",
+        "section_width": "full-width",
+        "extend_media": true,
+        "color_scheme": "scheme-4",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "page-content": {
+          "type": "page-content",
+          "settings": {},
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "page-content"
+      ],
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "color_scheme": "",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "section_fjT4EP": {
+      "type": "section",
+      "blocks": {
+        "text_8GikCw": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Subscribe to our emails</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_aHNNPR": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and special offers. </p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "paragraph",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "email_signup_VdgjrQ": {
+          "type": "email-signup",
+          "settings": {
+            "width": "custom",
+            "custom_width": 50,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "heading": "",
+            "heading_preset": "h3",
+            "border_style": "all",
+            "border_width": 1,
+            "border_radius": 100,
+            "input_type_preset": "paragraph",
+            "style_class": "button-unstyled",
+            "display_type": "arrow",
+            "label": "Sign up",
+            "integrated_button": true,
+            "button_type_preset": "paragraph",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_8GikCw",
+        "text_aHNNPR",
+        "email_signup_VdgjrQ"
+      ],
+      "disabled": true,
+      "name": "t:names.email_signup",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "section_P8N83T": {
+      "type": "section",
+      "blocks": {
+        "custom_liquid_wJVtVc": {
+          "type": "custom-liquid",
+          "name": "t:names.custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  .gamma-testimonials {\n    background: #050608;\n    color: #ffffff;\n    padding: 36px 20px 48px;\n    font-family: inherit;\n  }\n\n  .gamma-testimonials * {\n    box-sizing: border-box;\n  }\n\n  .gamma-testimonials-inner {\n    max-width: 1200px;\n    margin: 0 auto;\n  }\n\n  .gamma-testimonials-label {\n    color: #ed7937;\n    font-size: 11px;\n    font-weight: 700;\n    letter-spacing: 1.5px;\n    margin: 0 0 8px;\n    text-transform: uppercase;\n  }\n\n  .gamma-testimonials-title {\n    color: #ffffff;\n    font-size: clamp(23px, 3vw, 30px);\n    font-weight: 800;\n    line-height: 1.15;\n    letter-spacing: -0.5px;\n    margin: 0 0 10px;\n  }\n\n  .gamma-testimonials-subtitle {\n    color: #a4a7af;\n    font-size: 13px;\n    line-height: 1.6;\n    margin: 0 0 24px;\n  }\n\n  .gamma-testimonials-grid {\n    display: grid;\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 14px;\n    align-items: stretch;\n  }\n\n  .gamma-testimonial-card {\n    display: flex;\n    flex-direction: column;\n    background: #202022;\n    border: 1px solid #303034;\n    border-radius: 5px;\n    padding: 24px 22px;\n    min-width: 0;\n  }\n\n  .gamma-testimonial-category {\n    color: #ed7937;\n    font-size: 10px;\n    font-weight: 800;\n    letter-spacing: 1px;\n    text-transform: uppercase;\n    margin: 0 0 18px;\n  }\n\n  .gamma-testimonial-heading {\n    color: #ffffff;\n    font-size: 18px;\n    font-weight: 800;\n    line-height: 1.3;\n    letter-spacing: -0.3px;\n    margin: 0 0 14px;\n  }\n\n  .gamma-testimonial-quote {\n    color: #d5d5d8;\n    font-size: 13px;\n    line-height: 1.75;\n    margin: 0 0 20px;\n    flex-grow: 1;\n  }\n\n  .gamma-testimonial-divider {\n    width: 100%;\n    border: 0;\n    border-top: 1px solid rgba(255,255,255,.12);\n    margin: 0 0 14px;\n  }\n\n  .gamma-testimonial-author {\n    color: #ffffff;\n    font-size: 12px;\n    font-weight: 700;\n    margin: 0;\n  }\n\n  @media (max-width: 800px) {\n    .gamma-testimonials {\n      padding: 28px 16px 36px;\n    }\n\n    .gamma-testimonials-title {\n      font-size: 24px;\n    }\n\n    .gamma-testimonials-subtitle {\n      font-size: 12px;\n      margin-bottom: 19px;\n    }\n\n    .gamma-testimonials-grid {\n      grid-template-columns: 1fr;\n      gap: 12px;\n      max-width: 480px;\n      margin: 0 auto;\n    }\n\n    .gamma-testimonial-card {\n      padding: 20px;\n    }\n\n    .gamma-testimonial-category {\n      margin-bottom: 12px;\n    }\n\n    .gamma-testimonial-heading {\n      font-size: 17px;\n      margin-bottom: 10px;\n    }\n\n    .gamma-testimonial-quote {\n      font-size: 12.5px;\n      line-height: 1.65;\n      margin-bottom: 16px;\n    }\n  }\n</style>\n\n<section class=\"gamma-testimonials\" id=\"gamma-athlete-stories\">\n  <div class=\"gamma-testimonials-inner\">\n\n    <p class=\"gamma-testimonials-label\">\n      GAMMA BY RHYTHM | ATHLETE EXPERIENCES\n    </p>\n\n    <h2 class=\"gamma-testimonials-title\">\n      HEAR IT FROM THE ATHLETES.\n    </h2>\n\n    <p class=\"gamma-testimonials-subtitle\">\n      Real perspectives on confidence, coachability,\n      and growth beyond basketball.\n    </p>\n\n    <div class=\"gamma-testimonials-grid\">\n\n      <!-- TESTIMONIAL 01 -->\n      <article class=\"gamma-testimonial-card\">\n\n        <p class=\"gamma-testimonial-category\">\n          CONFIDENCE & MINDSET\n        </p>\n\n        <h3 class=\"gamma-testimonial-heading\">\n          “Played With More Confidence”\n        </h3>\n\n        <p class=\"gamma-testimonial-quote\">\n          “Once I stopped overthinking and started\n          focusing on the game, I was able to play\n          more freely and trust the work I put in.”\n        </p>\n\n        <hr class=\"gamma-testimonial-divider\">\n\n        <p class=\"gamma-testimonial-author\">\n          — Boston Baugh\n        </p>\n\n      </article>\n\n      <!-- TESTIMONIAL 02 -->\n      <article class=\"gamma-testimonial-card\">\n\n        <p class=\"gamma-testimonial-category\">\n          COACHABILITY\n        </p>\n\n        <h3 class=\"gamma-testimonial-heading\">\n          “Learned How to Be Coachable”\n        </h3>\n\n        <p class=\"gamma-testimonial-quote\">\n          “Gamma taught me how to be coachable.\n          Instead of just taking feedback in a\n          negative way and making it into a positive,\n          I had to bump down my ego a little bit,\n          but it paid off.”\n        </p>\n\n        <hr class=\"gamma-testimonial-divider\">\n\n        <p class=\"gamma-testimonial-author\">\n          — DeShawn Sweet\n        </p>\n\n      </article>\n\n      <!-- TESTIMONIAL 03 -->\n      <article class=\"gamma-testimonial-card\">\n\n        <p class=\"gamma-testimonial-category\">\n          BEYOND BASKETBALL\n        </p>\n\n        <h3 class=\"gamma-testimonial-heading\">\n          “Helped Me Grow Beyond Basketball”\n        </h3>\n\n        <p class=\"gamma-testimonial-quote\">\n          “Gamma taught me that basketball isn't\n          my identity. It helped me focus on\n          becoming a better person through\n          discipline, recovery, consistency,\n          and the habits I build every day.”\n        </p>\n\n        <hr class=\"gamma-testimonial-divider\">\n\n        <p class=\"gamma-testimonial-author\">\n          — Javon Daniel\n        </p>\n\n      </article>\n\n    </div>\n  </div>\n</section>"
+          },
+          "blocks": {}
+        },
+        "video_BYGtDk": {
+          "type": "video",
+          "name": "t:names.video",
+          "settings": {
+            "source": "url",
+            "video_url": "https://www.youtube.com/watch?v=IUAvVbU8Fyg",
+            "video_autoplay": false,
+            "video_loop": false,
+            "alt": "",
+            "custom_width": 100,
+            "custom_width_mobile": 100,
+            "aspect_ratio": "16/9",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "group_KAechg": {
+          "type": "group",
+          "name": "t:names.caption",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "custom_liquid_wJVtVc",
+        "video_BYGtDk",
+        "group_KAechg"
+      ],
+      "name": "t:names.video_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 32,
+        "padding-block-end": 32
+      }
+    },
+    "section_AH8PtF": {
+      "type": "section",
+      "blocks": {
+        "text_i8p9Fr": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Frequently asked questions</h2>",
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "h3",
+            "font": "var(--font-body--family)",
+            "font_size": "",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "accordion_jPXe9c": {
+          "type": "accordion",
+          "name": "t:names.accordion",
+          "settings": {
+            "icon": "caret",
+            "dividers": true,
+            "type_preset": "h5",
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "accordion_row_mhhWMd": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Which coaching experience is right for my athlete?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_x3k3Qz": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<ul><li><strong>The Mental Performance Reset ($79):</strong> &nbsp;Best for athletes struggling with confidence, overthinking, or recovering from mistakes.</li><li><strong>The GAMMA 4-Week Blueprint ($399):</strong>&nbsp;Best for athletes who need a personalized development plan, structure, and accountability.</li><li><strong>1:1 Basketball Training:</strong>&nbsp;Best for athletes looking for hands-on skill development and on-court training.</li></ul>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_x3k3Qz"
+              ]
+            },
+            "accordion_row_g4eRq3": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "How do I schedule my session?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_EPabq9": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>After checkout, you'll receive email instructions to book your session with Coach Charles.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_EPabq9"
+              ]
+            },
+            "accordion_row_xPbFt7": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Can I reschedule my session?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_DiBkRg": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Yes! Virtual sessions can be rescheduled based on availability. In-person training must be rescheduled at least 24 hours in advance.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_DiBkRg"
+              ]
+            },
+            "accordion_row_V6BWFC": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Can parents book for their athlete?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_bTx8fr": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Absolutely! Parents can purchase and schedule coaching for their athlete.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_bTx8fr"
+              ]
+            }
+          },
+          "block_order": [
+            "accordion_row_mhhWMd",
+            "accordion_row_g4eRq3",
+            "accordion_row_xPbFt7",
+            "accordion_row_V6BWFC"
+          ]
+        }
+      },
+      "block_order": [
+        "text_i8p9Fr",
+        "accordion_jPXe9c"
+      ],
+      "name": "t:names.faq_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    }
+  },
+  "order": [
+    "hero_NhqhBY",
+    "custom_liquid_6AnEF8",
+    "custom_liquid_qMCiwT",
+    "media_with_content_CXjF9g",
+    "main",
+    "section_fjT4EP",
+    "section_P8N83T",
+    "section_AH8PtF"
+  ]
+}

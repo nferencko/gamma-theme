@@ -1,0 +1,815 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_VdXqrG": {
+      "type": "section",
+      "blocks": {
+        "text_34DmFX": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<p>YOU’RE PUTTING IN THE WORK.</p><p>MAKE SURE IT SHOWS UP IN GAMES.</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_LHzeFU": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>Gamma gives serious basketball athletes the structure, mindset, and guidance to turn the work they’re already doing into more trust from their coach and more confidence when it counts.</p><p>Built by pro athlete, 2× MVP, and National Champion&nbsp;<strong>Coach Charles Elzie III.</strong></p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "button_qfR8Dj": {
+          "type": "button",
+          "name": "t:names.button",
+          "settings": {
+            "label": "CHOOSE YOUR PATH",
+            "link": "/pages/athletes#gamma-path",
+            "open_in_new_tab": false,
+            "style_class": "button",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_34DmFX",
+        "text_LHzeFU",
+        "button_qfR8Dj"
+      ],
+      "name": "t:names.rich_text_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 25,
+        "section_width": "page-width",
+        "section_height": "small",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "page-content": {
+          "type": "page-content",
+          "settings": {},
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "page-content"
+      ],
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "color_scheme": "",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "media_with_content_Xqja6K": {
+      "type": "media-with-content",
+      "blocks": {
+        "media": {
+          "type": "_media-without-appearance",
+          "static": true,
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/A79A9999.jpg",
+            "link": "",
+            "video_loop": true,
+            "video_autoplay": false,
+            "image_position": "contain",
+            "video_position": "cover"
+          },
+          "blocks": {}
+        },
+        "content": {
+          "type": "_content-without-appearance",
+          "static": true,
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "space-between",
+            "gap": 24
+          },
+          "blocks": {
+            "text_yzHrd4": {
+              "type": "text",
+              "name": "t:names.caption",
+              "settings": {
+                "text": "<p><strong>THE GAMMA FRAMEWORK</strong></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h5",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-primary)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "group_UH8yPF": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "text_eCj8Vf": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<p>HERE'S HOW WE BUILD YOU UP</p>",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h3",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_FyCyaC": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Start with your&nbsp;<strong>Skill</strong>&nbsp;- &nbsp;what you can do on the court.</p><p>Build your&nbsp;<strong>Identity</strong>&nbsp;- who you are as an athlete.&nbsp;</p><p>Grow into&nbsp;<strong>Leadership</strong>&nbsp;- how you carry yourself and your team.</p><p>Achieve&nbsp;<strong>Longevity</strong>&nbsp;- a career, not just a season.</p><p><strong>Most athletes only train the first one. We train all four.</strong></p>",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_eCj8Vf",
+                "text_FyCyaC"
+              ]
+            }
+          },
+          "block_order": [
+            "text_yzHrd4",
+            "group_UH8yPF"
+          ]
+        }
+      },
+      "name": "t:names.editorial",
+      "settings": {
+        "media_position": "left",
+        "media_width": "medium",
+        "media_height": "60svh",
+        "section_width": "full-width",
+        "extend_media": true,
+        "color_scheme": "scheme-1",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "divider_xhitXG": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    },
+    "section_cd9t8n": {
+      "type": "section",
+      "blocks": {
+        "text_YYyTLP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>\"THE ATHLETES WHO MAKE IT AREN'T JUST TALENTED. THEY HAVE A PLAN.\"</p>",
+            "width": "100%",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "h2",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "button_VHMRGb": {
+          "type": "button",
+          "settings": {
+            "label": "- COACH CHARLES",
+            "link": "shopify://pages/pro-journey",
+            "open_in_new_tab": false,
+            "style_class": "link",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_YYyTLP",
+        "button_VHMRGb"
+      ],
+      "name": "t:names.pull_quote",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
+    },
+    "divider_mDXYnr": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    },
+    "section_m9UpDe": {
+      "type": "section",
+      "blocks": {
+        "text_e8BWaP": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<p><strong>CHOOSE YOUR PATH</strong></p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h3",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_7JFTdG": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_tACKJc": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_e8BWaP",
+        "text_7JFTdG",
+        "text_tACKJc"
+      ],
+      "disabled": true,
+      "name": "t:names.rich_text_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 0,
+        "section_width": "page-width",
+        "section_height": "small",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 0
+      }
+    },
+    "section_EW6ndc": {
+      "type": "section",
+      "blocks": {
+        "group_CGCdEh": {
+          "type": "group",
+          "name": "t:names.column",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 8,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_UVB8eG": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<p><strong>Gamma Academy</strong> </p><p>Online training. Skill development. Start anytime. Build the habits coaches trust: between practices.</p><p><strong>$29/MONTH</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h4",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_mnaByb": {
+              "type": "text",
+              "name": "t:names.description",
+              "settings": {
+                "text": "",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_CzUiAK": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "JOIN THE ACADEMY",
+                "link": "https://www.skool.com/gamma-academy-gxr/about",
+                "open_in_new_tab": false,
+                "style_class": "button",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_UVB8eG",
+            "text_mnaByb",
+            "button_CzUiAK"
+          ]
+        },
+        "group_B6rmXC": {
+          "type": "group",
+          "name": "t:names.column",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 8,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_k6GWwM": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<p><strong>The Athlete Blueprint</strong></p><p>Turn development into a clear path toward college basketball.</p><p><strong>$55/MONTH or $349/YEAR</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h4",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_yiVB44": {
+              "type": "text",
+              "name": "t:names.description",
+              "settings": {
+                "text": "",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_L39mpD": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "EXPLORE THE BLUEPRINT",
+                "link": "https://www.skool.com/gamma-by-rhythm/about",
+                "open_in_new_tab": true,
+                "style_class": "button",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_k6GWwM",
+            "text_yiVB44",
+            "button_L39mpD"
+          ]
+        }
+      },
+      "block_order": [
+        "group_CGCdEh",
+        "group_B6rmXC"
+      ],
+      "disabled": true,
+      "name": "t:names.multicolumn",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "flex-start",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 100
+      }
+    },
+    "custom_liquid_g9mWzE": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "<div id=\"gamma-path\"></div>\n\n<style>\n  .gamma-paths {\n    background: #050608;\n    color: #ffffff;\n    padding: 38px 20px 42px;\n    font-family: inherit;\n  }\n\n  .gamma-paths * {\n    box-sizing: border-box;\n  }\n\n  .gamma-paths-inner {\n    max-width: 1200px;\n    margin: 0 auto;\n  }\n\n  .gamma-paths-label {\n    color: #ed7937;\n    font-size: 11px;\n    font-weight: 700;\n    letter-spacing: 1.5px;\n    text-transform: uppercase;\n    margin: 0 0 8px;\n  }\n\n  .gamma-paths-title {\n    color: #ffffff;\n    font-size: clamp(23px, 3vw, 30px);\n    font-weight: 800;\n    line-height: 1.15;\n    letter-spacing: -0.5px;\n    margin: 0 0 26px;\n  }\n\n  .gamma-paths-grid {\n    display: grid;\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 14px;\n    align-items: stretch;\n  }\n\n  .gamma-path-card {\n    display: flex;\n    flex-direction: column;\n    background: #f6f8fb;\n    color: #121417;\n    border: 1px solid #e1e4e8;\n    border-radius: 5px;\n    padding: 23px 21px;\n    min-width: 0;\n  }\n\n  .gamma-path-card.featured {\n    background: #101114;\n    color: #ffffff;\n    border: 1px solid #ed7937;\n  }\n\n  .gamma-path-category {\n    color: #e87333;\n    font-size: 10px;\n    font-weight: 800;\n    letter-spacing: 1px;\n    text-transform: uppercase;\n    margin: 0 0 14px;\n  }\n\n  .gamma-path-name {\n    font-size: clamp(17px, 1.8vw, 21px);\n    font-weight: 800;\n    line-height: 1.2;\n    letter-spacing: -0.4px;\n    margin: 0 0 12px;\n    color: inherit;\n  }\n\n  .gamma-path-price {\n    font-size: 29px;\n    font-weight: 800;\n    line-height: 1.1;\n    letter-spacing: -0.5px;\n    margin: 0 0 4px;\n    color: inherit;\n  }\n\n  .gamma-path-price.location {\n    font-size: 14px;\n    letter-spacing: 0;\n    line-height: 1.4;\n    margin: 5px 0 8px;\n  }\n\n  .gamma-path-duration {\n    color: #8993a5;\n    font-size: 12px;\n    line-height: 1.5;\n    margin: 0;\n  }\n\n  /* Subtle location and availability addition */\n  .gamma-path-availability {\n    color: #747b86;\n    font-size: 11.5px;\n    line-height: 1.6;\n    margin: 9px 0 0;\n  }\n\n  .gamma-path-availability strong {\n    color: #34383e;\n    font-weight: 800;\n  }\n\n  .gamma-path-divider {\n    border: 0;\n    border-top: 1px solid rgba(100,110,125,.14);\n    margin: 18px 0;\n  }\n\n  .gamma-path-card.featured .gamma-path-divider {\n    border-color: rgba(255,255,255,.13);\n  }\n\n  .gamma-path-headline {\n    color: inherit;\n    font-size: 15px;\n    font-weight: 800;\n    line-height: 1.35;\n    margin: 0 0 9px;\n  }\n\n  .gamma-path-description {\n    color: #747b86;\n    font-size: 12px;\n    line-height: 1.6;\n    margin: 0 0 15px;\n  }\n\n  .gamma-path-card.featured .gamma-path-description {\n    color: #a4a7af;\n  }\n\n  .gamma-path-detail {\n    color: #747b86;\n    font-size: 11.5px;\n    line-height: 1.6;\n    margin: 0 0 10px;\n  }\n\n  .gamma-path-detail strong {\n    color: #34383e;\n    font-weight: 800;\n  }\n\n  .gamma-path-card.featured .gamma-path-detail {\n    color: #a4a7af;\n  }\n\n  .gamma-path-card.featured .gamma-path-detail strong {\n    color: #e8e9ed;\n  }\n\n  .gamma-path-button {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    min-height: 42px;\n    padding: 11px 10px;\n    margin-top: auto;\n    background: #101114;\n    color: #ffffff !important;\n    text-align: center;\n    text-decoration: none;\n    font-size: 12px;\n    font-weight: 800;\n    line-height: 1.3;\n    border-radius: 3px;\n    transition: opacity .2s ease;\n  }\n\n  .gamma-path-button:hover {\n    opacity: .85;\n  }\n\n  .gamma-path-card.featured .gamma-path-button {\n    background: #ed7937;\n    color: #101114 !important;\n  }\n\n  .gamma-path-card:not(.featured):last-child .gamma-path-button {\n    background: #42454a;\n  }\n\n  .gamma-path-spacer {\n    flex-grow: 1;\n    min-height: 15px;\n  }\n\n  @media (max-width: 800px) {\n    .gamma-paths {\n      padding: 30px 16px 35px;\n    }\n\n    .gamma-paths-title {\n      font-size: 24px;\n      margin-bottom: 19px;\n    }\n\n    .gamma-paths-grid {\n      grid-template-columns: 1fr;\n      gap: 12px;\n      max-width: 480px;\n      margin: 0 auto;\n    }\n\n    .gamma-path-card {\n      padding: 20px;\n    }\n\n    .gamma-path-category {\n      margin-bottom: 10px;\n    }\n\n    .gamma-path-name {\n      font-size: 20px;\n      margin-bottom: 10px;\n    }\n\n    .gamma-path-price {\n      font-size: 27px;\n    }\n\n    .gamma-path-price.location {\n      font-size: 14px;\n    }\n\n    .gamma-path-divider {\n      margin: 14px 0;\n    }\n\n    .gamma-path-description {\n      margin-bottom: 11px;\n    }\n\n    .gamma-path-detail {\n      margin-bottom: 8px;\n    }\n\n    .gamma-path-spacer {\n      min-height: 9px;\n    }\n  }\n\n  .gamma-path-photo {\n    margin: -23px -21px 20px;\n    aspect-ratio: 4 / 3;\n    background: #2a2a2a;\n    overflow: hidden;\n    border-radius: 4px 4px 0 0;\n  }\n  .gamma-path-photo img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    object-position: center 25%;\n    display: block;\n  }\n  @media (max-width: 800px) {\n    .gamma-path-photo { margin: -20px -20px 16px; aspect-ratio: 4 / 3; }\n  }\n</style>\n\n<section class=\"gamma-paths\">\n  <div class=\"gamma-paths-inner\">\n    <p class=\"gamma-paths-label\">GAMMA BY RHYTHM | CHOOSE YOUR PATH</p>\n    <h2 class=\"gamma-paths-title\">THREE WAYS TO TRAIN WITH COACH CHARLES.</h2>\n    <div class=\"gamma-paths-grid\">\n      <article class=\"gamma-path-card\">\n        <div class=\"gamma-path-photo\"><img src=\"https://cdn.shopify.com/s/files/1/0662/0892/3766/files/A79A0778.jpg?v=1792029893&amp;width=900\" alt=\"Gamma athlete working through Gamma Academy\" onerror=\"this.remove()\"></div>\n        <p class=\"gamma-path-category\">01 — ONLINE PROGRAM</p>\n        <h3 class=\"gamma-path-name\">Gamma Academy</h3>\n        <p class=\"gamma-path-price\">$29/mo</p>\n        <p class=\"gamma-path-duration\">Online Training · Start Anytime</p>\n        <hr class=\"gamma-path-divider\">\n        <h4 class=\"gamma-path-headline\">Stop guessing what to do between practices.</h4>\n        <p class=\"gamma-path-description\">Daily standards, at-home development, and mindset training to build the habits coaches trust.</p>\n        <p class=\"gamma-path-detail\"><strong>Best For:</strong> Middle and high school athletes who need structure.</p>\n        <p class=\"gamma-path-detail\"><strong>Includes:</strong> Daily Standard Protocols + Basketball IQ Library + Performance Tracking + Live Monthly Q&amp;A with Coach Charles.</p>\n        <div class=\"gamma-path-spacer\"></div>\n        <a class=\"gamma-path-button\" href=\"https://www.skool.com/gamma-academy-gxr/about\">Join the Academy →</a>\n      </article>\n\n      <article class=\"gamma-path-card featured\">\n        <div class=\"gamma-path-photo\"><img src=\"https://cdn.shopify.com/s/files/1/0662/0892/3766/files/Screenshot_2026-10-14_at_6.20.10_PM.png?v=1792023624&amp;width=900\" alt=\"Coach Charles mentoring Gamma By Rhythm athletes\" onerror=\"this.remove()\"></div>\n        <p class=\"gamma-path-category\">02 — MENTORSHIP</p>\n        <h3 class=\"gamma-path-name\">Gamma By Rhythm</h3>\n        <p class=\"gamma-path-price\">$55/mo</p>\n        <p class=\"gamma-path-duration\">Monthly Membership · or $349/year</p>\n        <hr class=\"gamma-path-divider\">\n        <h4 class=\"gamma-path-headline\">Prepare for the next level.</h4>\n        <p class=\"gamma-path-description\">Go deeper into how you think, prepare, and carry yourself on the path to college basketball.</p>\n        <p class=\"gamma-path-detail\"><strong>Best For:</strong> Athletes serious about college basketball and beyond.</p>\n        <p class=\"gamma-path-detail\"><strong>Includes:</strong> The Athlete Blueprint System + Collegiate Coach Contact System + Social Media System + Monthly Live Coaching + Private Community.</p>\n        <div class=\"gamma-path-spacer\"></div>\n        <a class=\"gamma-path-button\" href=\"https://www.skool.com/gamma-by-rhythm/about\">Explore Gamma By Rhythm →</a>\n      </article>\n\n      <article class=\"gamma-path-card\">\n        <div class=\"gamma-path-photo\"><img src=\"https://cdn.shopify.com/s/files/1/0662/0892/3766/files/A79A0149_6245383f-f359-432f-b4c4-6f0122aace46.jpg?v=1792023704&amp;width=900\" alt=\"Coach Charles in a private 1:1 training session\" onerror=\"this.remove()\"></div>\n        <p class=\"gamma-path-category\">03 — PRIVATE COACHING</p>\n        <h3 class=\"gamma-path-name\">Book 1:1</h3>\n        <p class=\"gamma-path-price\">FROM $79</p>\n        <p class=\"gamma-path-duration\">Virtual or In-Person with Coach Charles</p>\n        <hr class=\"gamma-path-divider\">\n        <h4 class=\"gamma-path-headline\">Work directly with Coach Charles.</h4>\n        <p class=\"gamma-path-description\">Personal coaching built around your mindset, your plan, or your game on the court.</p>\n        <p class=\"gamma-path-detail\"><strong>Best For:</strong> Athletes who want direct, one-on-one coaching.</p>\n        <p class=\"gamma-path-detail\"><strong>Includes:</strong> Mental Performance Reset ($79) + GAMMA 4-Week Blueprint ($399) + In-Person Training.</p>\n        <div class=\"gamma-path-spacer\"></div>\n        <a class=\"gamma-path-button\" href=\"https://gammabyrhythm.com/pages/book-1-1-call\">See Coaching Options →</a>\n      </article>\n    </div>\n  </div>\n</section>",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    }
+  },
+  "order": [
+    "section_VdXqrG",
+    "main",
+    "media_with_content_Xqja6K",
+    "divider_xhitXG",
+    "section_cd9t8n",
+    "divider_mDXYnr",
+    "section_m9UpDe",
+    "section_EW6ndc",
+    "custom_liquid_g9mWzE"
+  ]
+}

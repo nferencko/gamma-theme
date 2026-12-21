@@ -1,0 +1,127 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "divider_CkJ8bA": {
+      "type": "divider",
+      "disabled": true,
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "scheme-ce2f9b28-fe77-4373-ac0c-6b75803d85bb",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    },
+    "custom_liquid_bGae86": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "{% unless request.path == '/pages/apparel' or request.page_type == 'product' or request.page_type == 'collection' %}\n<style>\n  #shopify-section-{{ section.id }} {\n    display: none !important;\n  }\n</style>\n{% endunless %}\n<style>\n@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');\n\n.gxr-footer,\n.gxr-footer * {\n  box-sizing: border-box;\n}\n\n.gxr-footer {\n  width: 100%;\n  background: #ffffff;\n  color: #08090b;\n  font-family: 'Montserrat', sans-serif;\n  padding: 0 4%;\n  margin: 0;\n}\n\n.gxr-footer a {\n  text-decoration: none;\n  color: inherit;\n  transition: opacity 0.2s ease;\n}\n\n.gxr-footer a:hover {\n  opacity: 0.5;\n}\n\n.gxr-footer-top {\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  gap: 40px;\n  border-top: 1px solid #dedede;\n  padding: 48px 0;\n}\n\n.gxr-footer-nav {\n  display: flex;\n  flex-direction: column;\n  gap: 18px;\n}\n\n.gxr-footer-nav a {\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 1.8px;\n  line-height: 1.5;\n}\n\n.gxr-footer-social {\n  display: flex;\n  flex-direction: column;\n  align-items: flex-end;\n  gap: 14px;\n}\n\n.gxr-footer-label {\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 1.8px;\n  margin-bottom: 2px;\n}\n\n.gxr-footer-social a {\n  font-size: 12px;\n  font-weight: 500;\n  color: #555555;\n  line-height: 1.5;\n}\n\n.gxr-footer-bottom {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  flex-wrap: wrap;\n  gap: 24px;\n  border-top: 1px solid #dedede;\n  padding: 30px 0;\n  color: #666b75;\n}\n\n.gxr-footer-copyright {\n  font-size: 10px;\n  font-weight: 500;\n  letter-spacing: 1.2px;\n  line-height: 1.6;\n}\n\n.gxr-footer-policies {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 22px;\n}\n\n.gxr-footer-policies a {\n  font-size: 10px;\n  font-weight: 500;\n  letter-spacing: 1px;\n  line-height: 1.6;\n}\n\n/* MOBILE */\n\n@media screen and (max-width: 768px) {\n\n  .gxr-footer {\n    padding: 0 20px;\n  }\n\n  .gxr-footer-top {\n    flex-direction: column;\n    gap: 30px;\n    padding: 32px 0;\n  }\n\n  .gxr-footer-nav {\n    gap: 15px;\n  }\n\n  .gxr-footer-nav a {\n    font-size: 11px;\n    letter-spacing: 1.5px;\n  }\n\n  .gxr-footer-social {\n    align-items: flex-start;\n    gap: 12px;\n  }\n\n  .gxr-footer-social a {\n    font-size: 11px;\n    overflow-wrap: anywhere;\n  }\n\n  .gxr-footer-bottom {\n    flex-direction: column;\n    align-items: flex-start;\n    gap: 20px;\n    padding: 24px 0;\n  }\n\n  .gxr-footer-policies {\n    gap: 12px 18px;\n  }\n\n  .gxr-footer-policies a {\n    font-size: 9px;\n    letter-spacing: 0.8px;\n  }\n\n  .gxr-footer-copyright {\n    font-size: 9px;\n  }\n}\n</style>\n\n<footer class=\"gxr-footer\">\n\n  <div class=\"gxr-footer-top\">\n\n    <nav class=\"gxr-footer-nav\"\n         aria-label=\"Footer navigation\">\n\n      <a href=\"{{ routes.root_url }}\">\n        HOME\n      </a>\n\n      <a href=\"/pages/pro-journey\">\n  MEET THE COACH\n</a>\n\n      <a href=\"/pages/mindset-training\">\n        MINDSET TRAINING\n      </a>\n\n    </nav>\n\n    <div class=\"gxr-footer-social\">\n\n      <div class=\"gxr-footer-label\">\n        INSTAGRAM\n      </div>\n\n      <a href=\"https://www.instagram.com/gammabyrhythm/\"\n         target=\"_blank\"\n         rel=\"noopener noreferrer\">\n        @gammabyrhythm\n      </a>\n\n      <a href=\"https://www.instagram.com/gamma.athlete/\"\n         target=\"_blank\"\n         rel=\"noopener noreferrer\">\n        @gamma.athlete\n      </a>\n\n      <a href=\"mailto:support@gammabyrhythm.com\">\n        support@gammabyrhythm.com\n      </a>\n\n    </div>\n\n  </div>\n\n  <div class=\"gxr-footer-bottom\">\n\n    <div class=\"gxr-footer-copyright\">\n      &copy; {{ 'now' | date: '%Y' }} GAMMA BY RHYTHM\n    </div>\n\n    <nav class=\"gxr-footer-policies\"\n         aria-label=\"Store policies\">\n\n      {% if shop.refund_policy != blank %}\n        <a href=\"{{ shop.refund_policy.url }}\">\n          REFUND POLICY\n        </a>\n      {% endif %}\n\n      {% if shop.shipping_policy != blank %}\n        <a href=\"{{ shop.shipping_policy.url }}\">\n          SHIPPING POLICY\n        </a>\n      {% endif %}\n\n      {% if shop.privacy_policy != blank %}\n        <a href=\"{{ shop.privacy_policy.url }}\">\n          PRIVACY POLICY\n        </a>\n      {% endif %}\n\n      <a href=\"mailto:support@gammabyrhythm.com\">\n        CONTACT INFORMATION\n      </a>\n\n    </nav>\n\n  </div>\n\n</footer>",
+        "color_scheme": "",
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "custom_liquid_FDXMCQ": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "{% if request.path == '/pages/apparel' or request.page_type == 'product' or request.page_type == 'collection' %}\n<style>\n  #shopify-section-{{ section.id }} {\n    display: none !important;\n  }\n</style>\n{% endif %}\n<!-- GAMMA BY RHYTHM — FOOTER (plain HTML) -->\n<style>\n  .gx-footer,\n  .gx-footer *,\n  .gx-footer *::before,\n  .gx-footer *::after {\n    box-sizing: border-box;\n  }\n  .gx-footer {\n    --gx-orange: #E8803A;\n    --gx-white: #FFFFFF;\n    --gx-muted: rgba(255, 255, 255, 0.65);\n    --gx-line: rgba(255, 255, 255, 0.15);\n    width: 100%;\n    max-width: 100%;\n    overflow: hidden;\n    background: #000;\n    color: var(--gx-white);\n    padding: 72px 24px 48px;\n    border-top: 1px solid var(--gx-line);\n  }\n  .gx-footer p { margin: 0; }\n  .gx-footer__inner {\n    max-width: 1280px;\n    margin: 0 auto;\n    display: grid;\n    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.6fr);\n    gap: 48px;\n  }\n  .gx-footer__brand {\n    font-size: 22px;\n    letter-spacing: 0.08em;\n    text-transform: uppercase;\n    line-height: 1.2;\n    margin-bottom: 12px !important;\n  }\n  .gx-footer__tagline {\n    color: var(--gx-muted);\n    font-size: 15px;\n    line-height: 1.6;\n  }\n  .gx-footer__social {\n    display: flex;\n    gap: 20px;\n    margin-top: 24px;\n  }\n  .gx-footer .gx-footer__social a {\n    font-size: 13px;\n    letter-spacing: 0.12em;\n    text-transform: uppercase;\n    color: var(--gx-orange);\n  }\n  .gx-footer .gx-footer__social a:hover { color: var(--gx-white); }\n  .gx-footer__heading {\n    color: var(--gx-orange);\n    font-size: 13px;\n    letter-spacing: 0.14em;\n    text-transform: uppercase;\n    font-weight: 600;\n    margin-bottom: 18px !important;\n  }\n  .gx-footer__list {\n    list-style: none;\n    margin: 0;\n    padding: 0;\n    display: grid;\n    gap: 12px;\n  }\n  .gx-footer a {\n    color: var(--gx-white);\n    text-decoration: none;\n    font-size: 15px;\n    overflow-wrap: anywhere;\n    transition: color 0.2s ease;\n  }\n  .gx-footer a:hover { color: var(--gx-orange); }\n  .gx-footer__signup-title {\n    font-size: 20px;\n    text-transform: uppercase;\n    letter-spacing: 0.04em;\n    line-height: 1.25;\n    margin-bottom: 10px !important;\n  }\n  .gx-footer__signup-text {\n    color: var(--gx-muted);\n    font-size: 15px;\n    line-height: 1.6;\n    margin-bottom: 20px !important;\n  }\n  .gx-footer__form {\n    display: flex;\n    width: 100%;\n    border: 1px solid var(--gx-white);\n  }\n  .gx-footer__form input[type=\"email\"] {\n    flex: 1 1 auto;\n    width: 100%;\n    min-width: 0;\n    background: transparent;\n    border: 0;\n    color: var(--gx-white);\n    padding: 16px;\n    font-size: 16px;\n    font-family: inherit;\n    outline: none;\n    box-shadow: none;\n  }\n  .gx-footer__form input[type=\"email\"]::placeholder { color: var(--gx-muted); }\n  .gx-footer__form button {\n    flex: 0 0 auto;\n    background: var(--gx-white);\n    color: var(--gx-orange);\n    border: 0;\n    padding: 0 22px;\n    font-family: inherit;\n    font-size: 14px;\n    letter-spacing: 0.1em;\n    text-transform: uppercase;\n    cursor: pointer;\n    transition: background 0.2s ease, color 0.2s ease;\n  }\n  .gx-footer__form button:hover {\n    background: var(--gx-orange);\n    color: var(--gx-white);\n  }\n  .gx-footer__fine {\n    color: var(--gx-muted);\n    font-size: 12px;\n    margin-top: 12px !important;\n  }\n  .gx-footer__success {\n    display: none;\n    border: 1px solid var(--gx-orange);\n    padding: 18px;\n    font-size: 15px;\n    line-height: 1.6;\n  }\n  .gx-footer__success a {\n    color: var(--gx-orange);\n    font-weight: 600;\n  }\n  .gx-footer--done .gx-footer__success { display: block; }\n  .gx-footer--done #gx-footer-signup { display: none; }\n\n  /* Tablet */\n  @media (max-width: 990px) {\n    .gx-footer__inner {\n      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);\n      gap: 40px;\n    }\n  }\n\n  /* Phone */\n  @media (max-width: 600px) {\n    .gx-footer { padding: 48px 20px 36px; }\n    .gx-footer__inner {\n      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);\n      gap: 36px 24px;\n    }\n    .gx-footer__signup {\n      grid-column: 1 / -1;\n      order: -2;\n      padding-bottom: 36px;\n      border-bottom: 1px solid var(--gx-line);\n    }\n    .gx-footer__brandcol {\n      grid-column: 1 / -1;\n      order: 1;\n      padding-top: 28px;\n      border-top: 1px solid var(--gx-line);\n    }\n    .gx-footer__signup-title { font-size: 17px; }\n    .gx-footer__signup-text { font-size: 14px; margin-bottom: 16px !important; }\n    .gx-footer__form {\n      flex-direction: column;\n      border: 0;\n      gap: 10px;\n    }\n    .gx-footer__form input[type=\"email\"] {\n      border: 1px solid var(--gx-white);\n      padding: 14px;\n    }\n    .gx-footer__form button {\n      width: 100%;\n      padding: 14px;\n    }\n    .gx-footer__heading { font-size: 12px; margin-bottom: 14px !important; }\n    .gx-footer__list { gap: 10px; }\n    .gx-footer a { font-size: 14px; }\n    .gx-footer__email-full { display: none; }\n    .gx-footer__brand { font-size: 16px; margin-bottom: 6px !important; }\n    .gx-footer__tagline { font-size: 13px; }\n    .gx-footer__tagline-extra { display: none; }\n    .gx-footer__social { margin-top: 14px; }\n  }\n</style>\n\n<footer class=\"gx-footer\" id=\"gx-footer\">\n  <div class=\"gx-footer__inner\">\n\n    <div class=\"gx-footer__brandcol\">\n      <p class=\"gx-footer__brand\">Gamma By Rhythm</p>\n      <p class=\"gx-footer__tagline\">The mental edge for serious athletes.<span class=\"gx-footer__tagline-extra\"> Built by pro athlete and National Champion Coach Charles Elzie III.</span></p>\n      <div class=\"gx-footer__social\">\n        <a href=\"https://www.instagram.com/gammaxrhythm/\" target=\"_blank\" rel=\"noopener\">Instagram</a>\n        <a href=\"https://www.youtube.com/@GammaByRhythm\" target=\"_blank\" rel=\"noopener\">YouTube</a>\n      </div>\n    </div>\n\n    <nav aria-label=\"Explore\">\n      <p class=\"gx-footer__heading\">Explore</p>\n      <ul class=\"gx-footer__list\">\n        <li><a href=\"/pages/athletes\">Athletes</a></li>\n        <li><a href=\"/pages/coaches\">Coaches</a></li>\n        <li><a href=\"/pages/parents\">Parents</a></li>\n        <li><a href=\"/pages/pro-journey\">Meet the Coach</a></li>\n        <li><a href=\"/pages/book-1-1-call\">Book 1:1</a></li>\n        <li><a href=\"/pages/apparel\">Apparel</a></li>\n      </ul>\n    </nav>\n\n    <nav aria-label=\"Support\">\n      <p class=\"gx-footer__heading\">Support</p>\n      <ul class=\"gx-footer__list\">\n        <li><a href=\"mailto:support@gammabyrhythm.com\">Contact Us</a></li>\n        <li class=\"gx-footer__email-full\"><a href=\"mailto:support@gammabyrhythm.com\">support@gammabyrhythm.com</a></li>\n        <li><a href=\"/policies/privacy-policy\">Privacy Policy</a></li>\n      </ul>\n    </nav>\n\n    <div class=\"gx-footer__signup\">\n      <p class=\"gx-footer__heading\">Free Download</p>\n      <p class=\"gx-footer__signup-title\">Get the Playing Time Blueprint</p>\n      <p class=\"gx-footer__signup-text\">Mindset tips from Coach Charles, plus first access to camps and apparel drops.</p>\n\n      <form method=\"post\" action=\"/contact#gx-footer\" id=\"gx-footer-signup\" accept-charset=\"UTF-8\">\n        <input type=\"hidden\" name=\"form_type\" value=\"customer\">\n        <input type=\"hidden\" name=\"utf8\" value=\"✓\">\n        <input type=\"hidden\" name=\"contact[tags]\" value=\"newsletter, footer-signup\">\n        <div class=\"gx-footer__form\">\n          <input type=\"email\" name=\"contact[email]\" placeholder=\"Your email\" aria-label=\"Email\" autocomplete=\"email\" required>\n          <button type=\"submit\">Subscribe</button>\n        </div>\n        <p class=\"gx-footer__fine\">Unsubscribe anytime.</p>\n      </form>\n\n      <div class=\"gx-footer__success\">\n        You're in. Here's your free blueprint:<br>\n        <a href=\"https://playingtime.gammabyrhythm.com/gift-page\" target=\"_blank\" rel=\"noopener\">Get the Playing Time Blueprint →</a>\n      </div>\n    </div>\n\n  </div>\n</footer>\n\n<script>\n  (function () {\n    if (window.location.search.indexOf('customer_posted=true') !== -1) {\n      var footer = document.getElementById('gx-footer');\n      if (footer) footer.classList.add('gx-footer--done');\n    }\n  })();\n</script>",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "utilities": {
+      "type": "footer-utilities",
+      "blocks": {
+        "copyright": {
+          "type": "footer-copyright",
+          "settings": {
+            "show_powered_by": true,
+            "font_size": "0.75rem",
+            "case": "none"
+          },
+          "blocks": {}
+        },
+        "footer_policy_list_wrEqbN": {
+          "type": "footer-policy-list",
+          "name": "t:names.policy_list",
+          "settings": {
+            "font_size": "0.75rem",
+            "case": "none"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "copyright",
+        "footer_policy_list_wrEqbN"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "page-width",
+        "gap": 24,
+        "divider_thickness": 0,
+        "color_scheme": "",
+        "padding-block-start": 100,
+        "padding-block-end": 40
+      }
+    },
+    "section_9FjKrC": {
+      "type": "section",
+      "disabled": true,
+      "name": "t:names.email_signup",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-1",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    }
+  },
+  "order": [
+    "divider_CkJ8bA",
+    "custom_liquid_bGae86",
+    "custom_liquid_FDXMCQ",
+    "utilities",
+    "section_9FjKrC"
+  ]
+}
