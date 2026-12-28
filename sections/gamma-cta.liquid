@@ -1,0 +1,77 @@
+{% comment %}
+  Section contract.
+  Gamma call to action: a full-width band (orange, black or dark grey) with a heading, text and buttons.
+  "Quote" layout sets the heading as a large pull quote with an attribution link.
+  @example
+  <!-- "Start free" band at the bottom of pages, Coach Charles quotes -->
+{% endcomment %}
+<section
+  class="g g--{{ section.settings.background }}"
+  {% if section.settings.anchor != blank %}id="{{ section.settings.anchor | handleize }}"{% endif %}
+>
+  <div class="g__wrap g__center">
+    {%- if section.settings.eyebrow != blank -%}
+      <span class="g__eyebrow">{{ section.settings.eyebrow | escape }}</span>
+    {%- endif -%}
+    {%- if section.settings.layout == 'quote' -%}
+      <p class="g-bigquote">{{ section.settings.heading }}</p>
+      {%- if section.settings.attribution != blank -%}
+        <p>
+          {%- if section.settings.attribution_link != blank -%}
+            <a href="{{ section.settings.attribution_link }}">— {{ section.settings.attribution | escape }}</a>
+          {%- else -%}
+            — {{ section.settings.attribution | escape }}
+          {%- endif -%}
+        </p>
+      {%- endif -%}
+    {%- else -%}
+      {%- if section.settings.heading != blank -%}<h2>{{ section.settings.heading }}</h2>{%- endif -%}
+    {%- endif -%}
+    {%- if section.settings.text != blank -%}
+      <div class="g__rte">{{ section.settings.text }}</div>
+    {%- endif -%}
+    {% render 'gamma-buttons', s: section.settings %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Gamma: call to action",
+  "tag": "div",
+  "class": "gamma-section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "background",
+      "label": "Background",
+      "options": [
+        { "value": "accent", "label": "Orange" },
+        { "value": "default", "label": "Black" },
+        { "value": "alt", "label": "Dark grey" }
+      ],
+      "default": "accent"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Style",
+      "options": [
+        { "value": "cta", "label": "Heading and buttons" },
+        { "value": "quote", "label": "Large quote" }
+      ],
+      "default": "cta"
+    },
+    { "type": "text", "id": "eyebrow", "label": "Small label above heading" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading or quote", "default": "Ready to train your mindset?" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "attribution", "label": "Quote by", "info": "Large quote style only" },
+    { "type": "url", "id": "attribution_link", "label": "Quote by link" },
+    { "type": "text", "id": "button_1_label", "label": "Main button label" },
+    { "type": "url", "id": "button_1_link", "label": "Main button link" },
+    { "type": "text", "id": "button_2_label", "label": "Second button label" },
+    { "type": "url", "id": "button_2_link", "label": "Second button link" },
+    { "type": "text", "id": "anchor", "label": "Anchor name" }
+  ],
+  "presets": [{ "name": "Gamma: call to action" }]
+}
+{% endschema %}

@@ -1,0 +1,57 @@
+{% comment %}
+  Section contract.
+  Gamma FAQ: a heading and expandable questions, built on native details/summary so it works without JavaScript.
+  @example
+  <!-- "Frequently asked questions" near the bottom of program pages -->
+{% endcomment %}
+<section
+  class="g g--{{ section.settings.background }}"
+  {% if section.settings.anchor != blank %}id="{{ section.settings.anchor | handleize }}"{% endif %}
+>
+  <div class="g__wrap">
+    <div class="g-faq" style="margin-inline:auto">
+      {%- if section.settings.heading != blank -%}<h2>{{ section.settings.heading }}</h2>{%- endif -%}
+      {%- for block in section.blocks -%}
+        <details {{ block.shopify_attributes }}>
+          <summary>{{ block.settings.question | escape }}</summary>
+          <div class="g__rte">{{ block.settings.answer }}</div>
+        </details>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Gamma: FAQ",
+  "tag": "div",
+  "class": "gamma-section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "background",
+      "label": "Background",
+      "options": [
+        { "value": "default", "label": "Black" },
+        { "value": "alt", "label": "Dark grey" }
+      ],
+      "default": "default"
+    },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Frequently asked questions" },
+    { "type": "text", "id": "anchor", "label": "Anchor name", "default": "faq" }
+  ],
+  "blocks": [
+    {
+      "type": "question",
+      "name": "Question",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question", "default": "Question" },
+        { "type": "richtext", "id": "answer", "label": "Answer", "default": "<p>Answer</p>" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Gamma: FAQ", "blocks": [{ "type": "question" }, { "type": "question" }, { "type": "question" }] }
+  ]
+}
+{% endschema %}

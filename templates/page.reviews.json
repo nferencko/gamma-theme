@@ -1,0 +1,81 @@
+{
+  "sections": {
+    "hero": {
+      "type": "gamma-hero",
+      "settings": {
+        "style": "plain",
+        "eyebrow": "Reviews",
+        "heading": "Hear it from the athletes.",
+        "text": "<p>Real perspectives on confidence, coachability, and growth beyond basketball.</p>"
+      }
+    },
+    "quotes": {
+      "type": "gamma-quotes",
+      "settings": {
+        "background": "default",
+        "heading": ""
+      },
+      "blocks": {
+        "quote_1": {
+          "type": "quote",
+          "settings": {
+            "label": "Confidence & mindset",
+            "title": "“Played With More Confidence”",
+            "quote": "“Once I stopped overthinking and started focusing on the game, I was able to play more freely and trust the work I put in.”",
+            "name": "Boston Baugh"
+          }
+        },
+        "quote_2": {
+          "type": "quote",
+          "settings": {
+            "label": "Coachability",
+            "title": "“Learned How to Be Coachable”",
+            "quote": "“Gamma taught me how to be coachable. Instead of just taking feedback in a negative way and making it into a positive, I had to bump down my ego a little bit, but it paid off.”",
+            "name": "DeShawn Sweet"
+          }
+        },
+        "quote_3": {
+          "type": "quote",
+          "settings": {
+            "label": "Beyond basketball",
+            "title": "“Helped Me Grow Beyond Basketball”",
+            "quote": "“Gamma taught me that basketball isn't my identity. It helped me focus on becoming a better person through discipline, recovery, consistency, and the habits I build every day.”",
+            "name": "Javon Daniel"
+          }
+        }
+      },
+      "block_order": [
+        "quote_1",
+        "quote_2",
+        "quote_3"
+      ]
+    },
+    "video": {
+      "type": "gamma-split",
+      "settings": {
+        "background": "alt",
+        "video_url": "https://www.youtube.com/watch?v=IUAvVbU8Fyg",
+        "eyebrow": "Athlete experiences",
+        "heading": "In their words",
+        "button_1_label": "Book a session",
+        "button_1_link": "/pages/book-1-1-call"
+      }
+    },
+    "start_free": {
+      "type": "gamma-cta",
+      "settings": {
+        "background": "accent",
+        "heading": "Start free",
+        "text": "<p>Not ready to book? Get the free Playing Time Blueprint from Coach Charles.</p>",
+        "button_1_label": "Get the free Blueprint",
+        "button_1_link": "https://playingtime.gammabyrhythm.com/gift-page"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "quotes",
+    "video",
+    "start_free"
+  ]
+}

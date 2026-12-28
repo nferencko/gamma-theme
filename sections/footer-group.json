@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "type": "footer",
   "name": "Footer",
@@ -35,7 +26,8 @@
         "section_width": "full-width",
         "padding-block-start": 0,
         "padding-block-end": 0
-      }
+      },
+      "disabled": true
     },
     "custom_liquid_FDXMCQ": {
       "type": "custom-liquid",
@@ -46,7 +38,8 @@
         "section_width": "page-width",
         "padding-block-start": 0,
         "padding-block-end": 0
-      }
+      },
+      "disabled": true
     },
     "utilities": {
       "type": "footer-utilities",
@@ -115,9 +108,60 @@
         "padding-block-start": 0,
         "padding-block-end": 0
       }
+    },
+    "gamma_footer": {
+      "type": "gamma-footer",
+      "settings": {
+        "brand_name": "Gamma By Rhythm",
+        "tagline": "<p>The mental edge for serious athletes. Built by pro athlete and National Champion Coach Charles Elzie III.</p>",
+        "social": "<p><a href=\"https://www.instagram.com/gammabyrhythm/\" title=\"Instagram @gammabyrhythm\">Instagram @gammabyrhythm</a> <a href=\"https://www.instagram.com/gamma.athlete/\" title=\"Instagram @gamma.athlete\">Instagram @gamma.athlete</a> <a href=\"https://www.instagram.com/gammaxrhythm/\" title=\"Instagram @gammaxrhythm\">Instagram @gammaxrhythm</a> <a href=\"https://www.youtube.com/@GammaByRhythm\" title=\"YouTube\">YouTube</a></p>",
+        "show_signup": true,
+        "signup_heading": "Get the Playing Time Blueprint",
+        "signup_text": "<p>Mindset tips from Coach Charles, plus first access to camps and apparel drops.</p>",
+        "success_text": "You're in. Here's your free blueprint:",
+        "success_link_label": "Get the Playing Time Blueprint →",
+        "success_link": "https://playingtime.gammabyrhythm.com/gift-page"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "heading": "Training",
+            "links": "<p><a href=\"/pages/athletes#right-for-you\" title=\"Is Gamma right for you?\">Is Gamma right for you?</a></p><p><a href=\"/pages/book-1-1-call\" title=\"1:1 coaching\">1:1 coaching</a></p><p><a href=\"/collections/private-basketball-training\" title=\"In-person training\">In-person training</a></p><p><a href=\"/pages/athletes#online\" title=\"Online programs\">Online programs</a></p><p><a href=\"/pages/camp\" title=\"Camps\">Camps</a></p>"
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "heading": "Coaches",
+            "links": "<p><a href=\"/pages/coaches\" title=\"Coaches start here\">Coaches start here</a></p><p><a href=\"/pages/coaches#team\" title=\"Team mindset training\">Team mindset training</a></p><p><a href=\"/pages/coaches#program\" title=\"Gamma for your program\">Gamma for your program</a></p><p><a href=\"/pages/coaches#partner\" title=\"Become a partner\">Become a partner</a></p>"
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "heading": "About",
+            "links": "<p><a href=\"/pages/pro-journey\" title=\"His story\">His story</a></p><p><a href=\"/pages/courses-bundles\" title=\"The Gamma System\">The Gamma System</a></p><p><a href=\"/pages/testimonials?view=reviews\" title=\"Reviews\">Reviews</a></p><p><a href=\"/pages/apparel\" title=\"Apparel\">Apparel</a></p>"
+          }
+        },
+        "column_4": {
+          "type": "column",
+          "settings": {
+            "heading": "Support",
+            "links": "<p><a href=\"/pages/parents\" title=\"Parents start here\">Parents start here</a></p><p><a href=\"/pages/book-1-1-call\" title=\"Book a session\">Book a session</a></p><p><a href=\"mailto:support@gammabyrhythm.com\" title=\"Contact us\">Contact us</a></p><p>support@gammabyrhythm.com</p>"
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3",
+        "column_4"
+      ]
     }
   },
   "order": [
+    "gamma_footer",
     "divider_CkJ8bA",
     "custom_liquid_bGae86",
     "custom_liquid_FDXMCQ",

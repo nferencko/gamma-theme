@@ -1,0 +1,85 @@
+{% comment %}
+  Section contract.
+  Gamma testimonials: a heading and a row of athlete or parent quotes.
+  @example
+  <!-- "Hear it from the athletes" on the homepage, Book 1:1 and Reviews pages -->
+{% endcomment %}
+{%- assign cols = section.blocks.size | at_most: 3 | at_least: 1 -%}
+<section
+  class="g g--{{ section.settings.background }}"
+  {% if section.settings.anchor != blank %}id="{{ section.settings.anchor | handleize }}"{% endif %}
+>
+  <div class="g__wrap">
+    {%- if section.settings.heading != blank or section.settings.intro != blank -%}
+      <div class="g__intro">
+        {%- if section.settings.eyebrow != blank -%}
+          <span class="g__eyebrow">{{ section.settings.eyebrow | escape }}</span>
+        {%- endif -%}
+        {%- if section.settings.heading != blank -%}<h2>{{ section.settings.heading }}</h2>{%- endif -%}
+        {%- if section.settings.intro != blank -%}<div class="g__lead">{{ section.settings.intro }}</div>{%- endif -%}
+      </div>
+    {%- endif -%}
+    <div class="g-cards" style="--g-cols: {{ cols }};">
+      {%- for block in section.blocks -%}
+        <figure class="g-card g-quote" style="margin:0" {{ block.shopify_attributes }}>
+          {%- if block.settings.image != blank -%}
+            <div class="g__media g__media--square">
+              {{ block.settings.image | image_url: width: 700 | image_tag: loading: 'lazy', widths: '300, 500, 700', sizes: '(min-width: 1000px) 33vw, 100vw', alt: block.settings.name | escape }}
+            </div>
+          {%- endif -%}
+          {%- if block.settings.label != blank -%}<span class="g-card__label">{{ block.settings.label | escape }}</span>{%- endif -%}
+          {%- if block.settings.title != blank -%}<h3>{{ block.settings.title | escape }}</h3>{%- endif -%}
+          <blockquote class="g-quote__text" style="margin:0">{{ block.settings.quote | escape | newline_to_br }}</blockquote>
+          {%- if block.settings.name != blank -%}
+            <figcaption class="g-quote__name">— {{ block.settings.name | escape }}</figcaption>
+          {%- endif -%}
+        </figure>
+      {%- endfor -%}
+    </div>
+    {% render 'gamma-buttons', s: section.settings %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Gamma: testimonials",
+  "tag": "div",
+  "class": "gamma-section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "background",
+      "label": "Background",
+      "options": [
+        { "value": "default", "label": "Black" },
+        { "value": "alt", "label": "Dark grey" }
+      ],
+      "default": "alt"
+    },
+    { "type": "text", "id": "eyebrow", "label": "Small label above heading" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Hear it from the athletes" },
+    { "type": "richtext", "id": "intro", "label": "Intro text" },
+    { "type": "text", "id": "button_1_label", "label": "Main button label" },
+    { "type": "url", "id": "button_1_link", "label": "Main button link" },
+    { "type": "text", "id": "button_2_label", "label": "Second button label" },
+    { "type": "url", "id": "button_2_link", "label": "Second button link" },
+    { "type": "text", "id": "anchor", "label": "Anchor name", "info": "Lets a link jump here, e.g. #reviews" }
+  ],
+  "blocks": [
+    {
+      "type": "quote",
+      "name": "Quote",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Photo" },
+        { "type": "text", "id": "label", "label": "Small label", "info": "e.g. Confidence & mindset" },
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "textarea", "id": "quote", "label": "Quote", "default": "Quote goes here." },
+        { "type": "text", "id": "name", "label": "Name" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Gamma: testimonials", "blocks": [{ "type": "quote" }, { "type": "quote" }, { "type": "quote" }] }
+  ]
+}
+{% endschema %}

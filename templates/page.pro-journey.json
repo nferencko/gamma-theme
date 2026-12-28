@@ -1,616 +1,195 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
-    "section_VdXqrG": {
-      "type": "section",
+    "hero": {
+      "type": "gamma-hero",
+      "settings": {
+        "style": "plain",
+        "eyebrow": "About Coach Charles",
+        "heading": "Meet the coach",
+        "text": "<p>From Player to Purpose. From Grind to Guidance.</p>",
+        "button_1_label": "Book a session",
+        "button_1_link": "/pages/book-1-1-call"
+      }
+    },
+    "bio": {
+      "type": "gamma-split",
+      "settings": {
+        "image": "shopify://shop_images/IMG_6867.jpg",
+        "eyebrow": "Coach Charles Elzie III",
+        "heading": "He's lived the mental game.",
+        "text": "<p>Pro Athlete · 2× MVP · National Champion · NLP-Certified Coach</p><p>From almost transferring in college to National Champion, and from undrafted to 2026 Big V MVP, Charles has lived every part of the mental game. Now an NLP-certified coach, he teaches athletes the mindset he had to learn the hard way.</p><p>If you’re putting in the work but don’t have a roadmap, this is built for you.</p>"
+      }
+    },
+    "credentials": {
+      "type": "gamma-stats",
+      "settings": {},
       "blocks": {
-        "text_34DmFX": {
-          "type": "text",
-          "name": "t:names.heading",
+        "stat_1": {
+          "type": "stat",
           "settings": {
-            "text": "<h2><strong>MEET THE COACH</strong></h2>",
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "h2",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
+            "value": "PRO",
+            "label": "International basketball player"
+          }
         },
-        "text_LHzeFU": {
-          "type": "text",
-          "name": "t:names.text",
+        "stat_2": {
+          "type": "stat",
           "settings": {
-            "text": "<p>From Player to Purpose. From Grind to Guidance.</p>",
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "rte",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
+            "value": "2× MVP",
+            "label": "Professional level"
+          }
         },
-        "button_qfR8Dj": {
-          "type": "button",
-          "name": "t:names.button",
+        "stat_3": {
+          "type": "stat",
           "settings": {
-            "label": "BOOK A SESSION",
-            "link": "shopify://pages/book-1-1-call",
-            "open_in_new_tab": false,
-            "style_class": "button",
-            "width": "fit-content",
-            "custom_width": 100,
-            "width_mobile": "fit-content",
-            "custom_width_mobile": 100
-          },
-          "blocks": {}
+            "value": "NATIONAL",
+            "label": "Champion"
+          }
+        },
+        "stat_4": {
+          "type": "stat",
+          "settings": {
+            "value": "NLP",
+            "label": "Certified coach"
+          }
         }
       },
       "block_order": [
-        "text_34DmFX",
-        "text_LHzeFU",
-        "button_qfR8Dj"
-      ],
-      "name": "t:names.rich_text_section",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 25,
-        "section_width": "page-width",
-        "section_height": "small",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 48,
-        "padding-block-end": 48
-      }
+        "stat_1",
+        "stat_2",
+        "stat_3",
+        "stat_4"
+      ]
     },
-    "main": {
-      "type": "main-page",
+    "journey": {
+      "type": "gamma-cards",
+      "settings": {
+        "heading": "The journey",
+        "columns": 3,
+        "intro": "<p>Every setback on this road is part of what he teaches. He didn't skip the hard parts, and neither will you.</p>"
+      },
       "blocks": {
-        "page-content": {
-          "type": "page-content",
-          "settings": {},
-          "blocks": {}
+        "card_1": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2026-10-21_at_1.58.07_PM.png",
+            "label": "01 · Seattle",
+            "title": "AAU to a full ride",
+            "text": "<p>AAU and high school championships, then a full-ride scholarship to the College of Idaho.</p>"
+          }
+        },
+        "card_2": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/IMG_4103_0d9845d3-4148-462e-9566-67be6870ab2d.jpg",
+            "label": "02 · The setback",
+            "title": "Almost transferred",
+            "text": "<p>Struggled for playing time. One honest talk with his coach, then a plan built on discipline.</p>"
+          }
+        },
+        "card_3": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6545.jpg",
+            "label": "03 · National champion",
+            "title": "First title in 20 years",
+            "text": "<p>Tournament MVP, Defensive Player of the Year, Conference Athlete of the Year.</p>"
+          }
+        },
+        "card_4": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2026-10-21_at_1.54.36_PM.png",
+            "label": "04 · Stayed ready",
+            "title": "Undrafted to All-Star",
+            "text": "<p>Went to the gym the night he went undrafted. Became Costa Rica's leading scorer.</p>"
+          }
+        },
+        "card_5": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6803.jpg",
+            "label": "05 · Pro",
+            "title": "Big V MVP in year one",
+            "text": "<p>First season with the Southern Peninsula Sharks in 2026: MVP, Defensive Player of the Year, Leading Scorer, and All-Star Five.</p>"
+          }
         }
       },
       "block_order": [
-        "page-content"
-      ],
-      "disabled": true,
-      "settings": {
-        "content_direction": "column",
-        "gap": 32,
-        "color_scheme": "",
-        "padding-block-start": 40,
-        "padding-block-end": 80
-      }
+        "card_1",
+        "card_2",
+        "card_3",
+        "card_4",
+        "card_5"
+      ]
     },
-    "media_with_content_Xqja6K": {
-      "type": "media-with-content",
-      "blocks": {
-        "media": {
-          "type": "_media-without-appearance",
-          "static": true,
-          "settings": {
-            "media_type": "image",
-            "image": "shopify://shop_images/IMG_6867.jpg",
-            "link": "",
-            "video_loop": true,
-            "video_autoplay": false,
-            "image_position": "cover",
-            "video_position": "cover"
-          },
-          "blocks": {}
-        },
-        "content": {
-          "type": "_content-without-appearance",
-          "static": true,
-          "settings": {
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "space-between",
-            "gap": 24
-          },
-          "blocks": {
-            "text_yzHrd4": {
-              "type": "text",
-              "name": "t:names.caption",
-              "settings": {
-                "text": "<p>COACH CHARLES ELZIE III</p>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h6",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "group_UH8yPF": {
-              "type": "group",
-              "settings": {
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 12,
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "link": "",
-                "open_in_new_tab": false,
-                "placeholder": "",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "text_eCj8Vf": {
-                  "type": "text",
-                  "name": "t:names.heading",
-                  "settings": {
-                    "text": "<p>HE’S LIVED THE MENTAL GAME.</p>",
-                    "width": "fit-content",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "h3",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                },
-                "text_FyCyaC": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Pro Athlete · 2× MVP · National Champion · NLP-Certified Coach</p><p>From almost transferring in college to National Champion, and from undrafted to 2026 Big V MVP, Charles has lived every part of the mental game. Now an NLP-certified coach, he teaches athletes the mindset he had to learn the hard way.</p><p>If you’re putting in the work but don’t have a roadmap, this is built for you.</p>",
-                    "width": "fit-content",
-                    "max_width": "narrow",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_eCj8Vf",
-                "text_FyCyaC"
-              ]
-            }
-          },
-          "block_order": [
-            "text_yzHrd4",
-            "group_UH8yPF"
-          ]
-        }
+    "faq": {
+      "type": "gamma-faq",
+      "settings": {
+        "heading": "Frequently asked questions",
+        "background": "alt",
+        "anchor": "faq"
       },
-      "name": "t:names.editorial",
-      "settings": {
-        "media_position": "left",
-        "media_width": "medium",
-        "media_height": "60svh",
-        "section_width": "full-width",
-        "extend_media": true,
-        "color_scheme": "scheme-1",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
-    "custom_liquid_AtFDaJ": {
-      "type": "custom-liquid",
-      "name": "t:names.custom_liquid",
-      "settings": {
-        "custom_liquid": "<!-- GAMMA BY RHYTHM — THE JOURNEY (Meet the Coach page)\n     To add a photo: Shopify Admin → Content → Files → Upload, copy the link,\n     and paste it between the quotes after src= on that card. -->\n<style>\n  .gx-journey, .gx-journey * { box-sizing: border-box; }\n  .gx-journey {\n    --gx-orange: #E8803A;\n    background: #000;\n    color: #fff;\n    padding: 104px 5% 96px;\n    overflow: hidden;\n  }\n  .gx-journey p { margin: 0; }\n  .gx-journey__head { max-width: 760px; margin-bottom: 48px; }\n  .gx-journey__eyebrow {\n    color: var(--gx-orange);\n    font-size: 13px;\n    letter-spacing: 0.16em;\n    font-weight: 700;\n    text-transform: uppercase;\n    margin-bottom: 14px !important;\n  }\n  .gx-journey__title {\n    font-size: clamp(32px, 4vw, 52px);\n    font-weight: 700;\n    line-height: 1.05;\n    text-transform: uppercase;\n    margin-bottom: 16px !important;\n  }\n  .gx-journey__intro {\n    font-size: 17px;\n    line-height: 1.65;\n    color: rgba(255, 255, 255, 0.72);\n  }\n  .gx-journey__row {\n    display: flex;\n    gap: 20px;\n  }\n  .gx-journey__card {\n    flex: 1 1 0;\n    min-width: 0;\n    display: flex;\n    flex-direction: column;\n    gap: 12px;\n  }\n  .gx-journey__photo {\n    position: relative;\n    aspect-ratio: 4 / 5;\n    background: #1c1c1c;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    text-align: center;\n    padding: 12px;\n    color: rgba(255, 255, 255, 0.45);\n    font-size: 12px;\n    letter-spacing: 0.08em;\n    text-transform: uppercase;\n    margin-bottom: 6px;\n  }\n  .gx-journey__photo img {\n    position: absolute;\n    inset: 0;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n  }\n  .gx-journey__step {\n    color: var(--gx-orange);\n    font-size: 12px;\n    letter-spacing: 0.14em;\n    font-weight: 700;\n    text-transform: uppercase;\n  }\n  .gx-journey__name {\n    font-size: 18px;\n    font-weight: 600;\n    line-height: 1.3;\n  }\n  .gx-journey__text {\n    font-size: 15px;\n    line-height: 1.55;\n    color: rgba(255, 255, 255, 0.72);\n  }\n  .gx-journey__hint { display: none; }\n\n  @media (max-width: 990px) {\n    .gx-journey { padding: 72px 0 64px; }\n    .gx-journey__head { padding: 0 20px; margin-bottom: 32px; }\n    .gx-journey__row {\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      scroll-padding-left: 20px;\n      padding: 0 20px 8px;\n      gap: 16px;\n      -webkit-overflow-scrolling: touch;\n      scrollbar-width: none;\n    }\n    .gx-journey__row::-webkit-scrollbar { display: none; }\n    .gx-journey__card {\n      flex: 0 0 72%;\n      max-width: 300px;\n      scroll-snap-align: start;\n    }\n    .gx-journey__hint {\n      display: block;\n      padding: 16px 20px 0;\n      font-size: 12px;\n      letter-spacing: 0.12em;\n      color: rgba(255, 255, 255, 0.45);\n      text-transform: uppercase;\n    }\n  }\n</style>\n\n<section class=\"gx-journey\">\n  <div class=\"gx-journey__head\">\n    <p class=\"gx-journey__eyebrow\">Coach Charles</p>\n    <p class=\"gx-journey__title\">The Journey</p>\n    <p class=\"gx-journey__intro\">Every setback on this road is part of what he teaches. He didn't skip the hard parts, and neither will you.</p>\n  </div>\n\n  <div class=\"gx-journey__row\">\n\n    <div class=\"gx-journey__card\">\n      <div class=\"gx-journey__photo\">Photo: Youth / AAU\n        <img src=\"https://cdn.shopify.com/s/files/1/0662/0892/3766/files/Screenshot_2026-10-21_at_1.58.07_PM.png?v=1792612808&amp;width=900\" alt=\"Charles Elzie playing youth basketball in Seattle\" onerror=\"this.remove()\">\n      </div>\n      <p class=\"gx-journey__step\">01 · Seattle</p>\n      <p class=\"gx-journey__name\">AAU to a full ride</p>\n      <p class=\"gx-journey__text\">AAU and high school championships, then a full-ride scholarship to the College of Idaho.</p>\n    </div>\n\n    <div class=\"gx-journey__card\">\n      <div class=\"gx-journey__photo\">Photo: College of Idaho\n        <img src=\"https://cdn.shopify.com/s/files/1/0662/0892/3766/files/IMG_4103_0d9845d3-4148-462e-9566-67be6870ab2d.jpg?v=1792613070&amp;width=900\" alt=\"Charles Elzie playing for the College of Idaho\" onerror=\"this.remove()\">\n      </div>\n      <p class=\"gx-journey__step\">02 · The Setback</p>\n      <p class=\"gx-journey__name\">Almost transferred</p>\n      <p class=\"gx-journey__text\">Struggled for playing time. One honest talk with his coach, then a plan built on discipline.</p>\n    </div>\n\n    <div class=\"gx-journey__card\">\n      <div class=\"gx-journey__photo\">Photo: NAIA MVP trophy\n        <img src=\"https://cdn.shopify.com/s/files/1/0662/0892/3766/files/IMG_6545.jpg?v=1792612214&amp;width=900\" alt=\"Charles Elzie celebrating the College of Idaho national championship\" onerror=\"this.remove()\">\n      </div>\n      <p class=\"gx-journey__step\">03 · National Champion</p>\n      <p class=\"gx-journey__name\">First title in 20 years</p>\n      <p class=\"gx-journey__text\">Tournament MVP, Defensive Player of the Year, Conference Athlete of the Year.</p>\n    </div>\n\n    <div class=\"gx-journey__card\">\n      <div class=\"gx-journey__photo\">Photo: Costa Rica\n        <img src=\"https://cdn.shopify.com/s/files/1/0662/0892/3766/files/Screenshot_2026-10-21_at_1.54.36_PM.png?v=1792612496&amp;width=900\" alt=\"Charles Elzie playing professionally in Costa Rica\" onerror=\"this.remove()\">\n      </div>\n      <p class=\"gx-journey__step\">04 · Stayed Ready</p>\n      <p class=\"gx-journey__name\">Undrafted to All-Star</p>\n      <p class=\"gx-journey__text\">Went to the gym the night he went undrafted. Became Costa Rica's leading scorer.</p>\n    </div>\n\n    <div class=\"gx-journey__card\">\n      <div class=\"gx-journey__photo\">Photo: Australia\n        <img src=\"https://cdn.shopify.com/s/files/1/0662/0892/3766/files/IMG_6803.jpg?v=1792612180&amp;width=900\" alt=\"Charles Elzie playing professionally in Australia\" onerror=\"this.remove()\">\n      </div>\n      <p class=\"gx-journey__step\">05 · Pro</p>\n      <p class=\"gx-journey__name\">Big V MVP in year one</p>\n      <p class=\"gx-journey__text\">First season with the Southern Peninsula Sharks in 2026: MVP, Defensive Player of the Year, Leading Scorer, and All-Star Five.</p>\n    </div>\n\n  </div>\n  <p class=\"gx-journey__hint\">Swipe →</p>\n</section>",
-        "color_scheme": "",
-        "section_width": "page-width",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
-    "section_CC3LiL": {
-      "type": "section",
       "blocks": {
-        "text_gGV3Rj": {
-          "type": "text",
-          "name": "t:names.heading",
+        "question_1": {
+          "type": "question",
           "settings": {
-            "text": "<h2>Frequently asked questions</h2>",
-            "width": "fit-content",
-            "max_width": "narrow",
-            "alignment": "left",
-            "type_preset": "h3",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
+            "question": "What is Gamma?",
+            "answer": "<p>Gamma waves represent the highest frequency, the state of peak alignment, awareness, and performance. We chose the name because development isn’t random. It’s a frequency you train yourself to operate in.</p><p>Built by former collegiate athletes and now business founders, Gamma aligns preparation with purpose, turning raw talent into disciplined, repeatable progression.</p>"
+          }
         },
-        "accordion_jDGqif": {
-          "type": "accordion",
-          "name": "t:names.accordion",
+        "question_2": {
+          "type": "question",
           "settings": {
-            "icon": "caret",
-            "dividers": true,
-            "type_preset": "h5",
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "accordion_row_m3LpU9": {
-              "type": "_accordion-row",
-              "settings": {
-                "heading": "What is Gamma?",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {
-                "text_kRgdjn": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Gamma waves represent the highest frequency, the state of peak alignment, awareness, and performance. We chose the name because development isn’t random. It’s a frequency you train yourself to operate in.</p><p>Built by former collegiate athletes and now business founders, Gamma aligns preparation with purpose, turning raw talent into disciplined, repeatable progression.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_kRgdjn"
-              ]
-            },
-            "accordion_row_B3Cjtx": {
-              "type": "_accordion-row",
-              "settings": {
-                "heading": "What’s the difference between Gamma by Rhythm and Gamma Academy?",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {
-                "text_xNpGwd": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Gamma Academy is where skill becomes structured: footwork, film, reps, preparation. </p><p>Gamma by Rhythm is where identity and discipline are built so your work actually compounds.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_xNpGwd"
-              ]
-            },
-            "accordion_row_ceyXxY": {
-              "type": "_accordion-row",
-              "name": "t:names.accordion_row",
-              "settings": {
-                "heading": "Is Coach Charles personally involved?",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {
-                "text_Jr7mGf": {
-                  "type": "text",
-                  "name": "t:names.text",
-                  "settings": {
-                    "text": "<p>Yes. Coach Charles leads the system, teaches core modules, and mentors directly in higher tiers.</p><p>The Gamma team supports delivery, but the philosophy, standards, and progression model come directly from his experience as a National Champion and current Pro Athlete.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_Jr7mGf"
-              ]
-            },
-            "accordion_row_LkJ4Fx": {
-              "type": "_accordion-row",
-              "name": "t:names.accordion_row",
-              "settings": {
-                "heading": "Where do I start?",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {
-                "text_DwTJgX": {
-                  "type": "text",
-                  "name": "t:names.text",
-                  "settings": {
-                    "text": "<p>Everything begins inside Gamma Academy.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_DwTJgX"
-              ]
-            },
-            "accordion_row_YEVChK": {
-              "type": "_accordion-row",
-              "name": "t:names.accordion_row",
-              "settings": {
-                "heading": "What happens when I join Skool?",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {
-                "text_AtM9zA": {
-                  "type": "text",
-                  "name": "t:names.text",
-                  "settings": {
-                    "text": "<p>You’ll enter a structured classroom environment with modules, progression guidance, and direct access to the Gamma community. </p><p>Start with “Welcome / Start Here” and follow the roadmap in order.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_AtM9zA"
-              ]
-            }
-          },
-          "block_order": [
-            "accordion_row_m3LpU9",
-            "accordion_row_B3Cjtx",
-            "accordion_row_ceyXxY",
-            "accordion_row_LkJ4Fx",
-            "accordion_row_YEVChK"
-          ]
+            "question": "What’s the difference between Gamma by Rhythm and Gamma Academy?",
+            "answer": "<p>Gamma Academy is where skill becomes structured: footwork, film, reps, preparation. </p><p>Gamma by Rhythm is where identity and discipline are built so your work actually compounds.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Is Coach Charles personally involved?",
+            "answer": "<p>Yes. Coach Charles leads the system, teaches core modules, and mentors directly in higher tiers.</p><p>The Gamma team supports delivery, but the philosophy, standards, and progression model come directly from his experience as a National Champion and current Pro Athlete.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Where do I start?",
+            "answer": "<p>Everything begins inside Gamma Academy.</p>"
+          }
+        },
+        "question_5": {
+          "type": "question",
+          "settings": {
+            "question": "What happens when I join Skool?",
+            "answer": "<p>You’ll enter a structured classroom environment with modules, progression guidance, and direct access to the Gamma community. </p><p>Start with “Welcome / Start Here” and follow the roadmap in order.</p>"
+          }
         }
       },
       "block_order": [
-        "text_gGV3Rj",
-        "accordion_jDGqif"
-      ],
-      "name": "t:names.faq_section",
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4",
+        "question_5"
+      ]
+    },
+    "cta": {
+      "type": "gamma-cta",
       "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 32,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 48,
-        "padding-block-end": 48
+        "heading": "Ready to train your mindset?",
+        "text": "<p>Book a 1:1 session with Coach Charles and get a plan built around you.</p>",
+        "button_1_label": "Book a session",
+        "button_1_link": "/pages/book-1-1-call"
       }
     }
   },
   "order": [
-    "section_VdXqrG",
-    "main",
-    "media_with_content_Xqja6K",
-    "custom_liquid_AtFDaJ",
-    "section_CC3LiL"
+    "hero",
+    "bio",
+    "credentials",
+    "journey",
+    "faq",
+    "cta"
   ]
 }

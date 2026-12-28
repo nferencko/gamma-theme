@@ -1,0 +1,113 @@
+{% comment %}
+  Section contract.
+  Gamma split: a photo, video or YouTube/Vimeo embed beside a headline, text and buttons.
+  With no media it becomes a single centered text column.
+  @example
+  <!-- "Meet Coach Charles", "Not sure where to start?", program explainers -->
+{% endcomment %}
+{%- liquid
+  assign has_media = false
+  if section.settings.video_url != blank or section.settings.video != blank or section.settings.image != blank
+    assign has_media = true
+  endif
+  assign layout = 'g-split'
+  if has_media == false
+    assign layout = 'g-split g-split--text-only'
+  elsif section.settings.media_side == 'right'
+    assign layout = 'g-split g-split--flip'
+  endif
+-%}
+<section
+  class="g g--{{ section.settings.background }}"
+  {% if section.settings.anchor != blank %}id="{{ section.settings.anchor | handleize }}"{% endif %}
+>
+  <div class="g__wrap {{ layout }}{% if has_media == false and section.settings.center %} g__center{% endif %}"
+    {% if has_media == false and section.settings.center %}style="margin-inline:auto"{% endif %}
+  >
+    {% render 'gamma-media', s: section.settings, alt: section.settings.heading %}
+    <div>
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="g__eyebrow">{{ section.settings.eyebrow | escape }}</span>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2>{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.text != blank -%}
+        <div class="g__rte">{{ section.settings.text }}</div>
+      {%- endif -%}
+      {%- if section.settings.quote_name != blank -%}
+        <p class="g__mute">{{ section.settings.quote_name | escape }}</p>
+      {%- endif -%}
+      {% render 'gamma-buttons', s: section.settings %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Gamma: photo and text",
+  "tag": "div",
+  "class": "gamma-section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "background",
+      "label": "Background",
+      "options": [
+        { "value": "default", "label": "Black" },
+        { "value": "alt", "label": "Dark grey" },
+        { "value": "accent", "label": "Orange" }
+      ],
+      "default": "default"
+    },
+    { "type": "header", "content": "Media" },
+    { "type": "image_picker", "id": "image", "label": "Photo" },
+    { "type": "video", "id": "video", "label": "Video file", "info": "Plays muted on a loop. Used instead of the photo when set." },
+    { "type": "video_url", "id": "video_url", "label": "YouTube or Vimeo link", "accept": ["youtube", "vimeo"], "info": "Used instead of the photo and video file when set." },
+    {
+      "type": "select",
+      "id": "media_side",
+      "label": "Media side on computers",
+      "options": [
+        { "value": "left", "label": "Left" },
+        { "value": "right", "label": "Right" }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "select",
+      "id": "media_ratio",
+      "label": "Photo shape",
+      "options": [
+        { "value": "portrait", "label": "Tall" },
+        { "value": "square", "label": "Square" },
+        { "value": "wide", "label": "Wide" }
+      ],
+      "default": "portrait"
+    },
+    {
+      "type": "select",
+      "id": "media_fit",
+      "label": "Photo fit",
+      "options": [
+        { "value": "cover", "label": "Fill the box" },
+        { "value": "contain", "label": "Show whole photo" }
+      ],
+      "default": "cover"
+    },
+    { "type": "header", "content": "Text" },
+    { "type": "text", "id": "eyebrow", "label": "Small label above headline" },
+    { "type": "inline_richtext", "id": "heading", "label": "Headline", "default": "Headline" },
+    { "type": "richtext", "id": "text", "label": "Text", "info": "Bulleted lists show as orange checkmarks." },
+    { "type": "text", "id": "quote_name", "label": "Name under text", "info": "For quotes, e.g. an athlete's name" },
+    { "type": "checkbox", "id": "center", "label": "Center text when there's no media", "default": true },
+    { "type": "header", "content": "Buttons" },
+    { "type": "text", "id": "button_1_label", "label": "Main button label" },
+    { "type": "url", "id": "button_1_link", "label": "Main button link" },
+    { "type": "text", "id": "button_2_label", "label": "Second button label" },
+    { "type": "url", "id": "button_2_link", "label": "Second button link" },
+    { "type": "text", "id": "anchor", "label": "Anchor name", "info": "Lets a link jump here, e.g. #online" }
+  ],
+  "presets": [{ "name": "Gamma: photo and text" }]
+}
+{% endschema %}

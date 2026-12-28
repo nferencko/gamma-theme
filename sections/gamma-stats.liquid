@@ -1,0 +1,42 @@
+{% comment %}
+  Section contract.
+  Gamma credentials strip: a row of big orange figures with a short label under each.
+  @example
+  <!-- Under the homepage hero: Pro / 2x MVP / National / NLP -->
+{% endcomment %}
+<section class="g g-stats" {% if section.settings.anchor != blank %}id="{{ section.settings.anchor | handleize }}"{% endif %}>
+  {%- for block in section.blocks -%}
+    <div class="g-stats__item" {{ block.shopify_attributes }}>
+      <span class="g-stats__value">{{ block.settings.value | escape }}</span>
+      <span class="g-stats__label">{{ block.settings.label | escape }}</span>
+    </div>
+  {%- endfor -%}
+</section>
+
+{% schema %}
+{
+  "name": "Gamma: credentials",
+  "tag": "div",
+  "class": "gamma-section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor name" }
+  ],
+  "blocks": [
+    {
+      "type": "stat",
+      "name": "Credential",
+      "settings": [
+        { "type": "text", "id": "value", "label": "Big text", "default": "PRO" },
+        { "type": "text", "id": "label", "label": "Label", "default": "Short label" }
+      ]
+    }
+  ],
+  "max_blocks": 6,
+  "presets": [
+    {
+      "name": "Gamma: credentials",
+      "blocks": [{ "type": "stat" }, { "type": "stat" }, { "type": "stat" }, { "type": "stat" }]
+    }
+  ]
+}
+{% endschema %}

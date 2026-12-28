@@ -1,0 +1,30 @@
+{% doc %}
+  Renders up to two Gamma pill buttons (primary + outlined) used by the gamma-* sections.
+  Renders nothing when neither button has both a label and a link.
+
+  @param {object} s - A settings object holding button_1_label, button_1_link, button_2_label, button_2_link
+  @param {string} [class] - Extra class for the wrapper
+
+  @example
+  {% render 'gamma-buttons', s: section.settings %}
+{% enddoc %}
+{%- liquid
+  assign has_1 = false
+  assign has_2 = false
+  if s.button_1_label != blank and s.button_1_link != blank
+    assign has_1 = true
+  endif
+  if s.button_2_label != blank and s.button_2_link != blank
+    assign has_2 = true
+  endif
+-%}
+{%- if has_1 or has_2 -%}
+  <div class="g__btns {{ class }}">
+    {%- if has_1 -%}
+      <a class="g__btn" href="{{ s.button_1_link }}">{{ s.button_1_label | escape }}</a>
+    {%- endif -%}
+    {%- if has_2 -%}
+      <a class="g__btn g__btn--ghost" href="{{ s.button_2_link }}">{{ s.button_2_label | escape }}</a>
+    {%- endif -%}
+  </div>
+{%- endif -%}

@@ -1,1330 +1,145 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
-    "section_VdXqrG": {
-      "type": "section",
+    "hero": {
+      "type": "gamma-hero",
+      "settings": {
+        "style": "plain",
+        "eyebrow": "For parents",
+        "heading": "You don't have to know everything about basketball.",
+        "text": "<p><strong>You just need to know your athlete is headed in the right direction. </strong></p><p>You invest the time. The practices. The trainers. The AAU fees. The travel. The camps.</p><p>But eventually every basketball parent asks the same question:</p><p><strong>Are we actually doing the right things?</strong></p><p>Gamma gives serious basketball families the structure and guidance to understand what matters now, what's missing, and what their athlete should do next.</p><p>Built by professional athlete, National Champion & MVP <strong>Coach Charles Elzie III.</strong></p>",
+        "button_1_label": "Start with the free Playing Time Blueprint",
+        "button_1_link": "https://playingtime.gammabyrhythm.com/gift-page"
+      }
+    },
+    "invested": {
+      "type": "gamma-split",
+      "settings": {
+        "image": "shopify://shop_images/A79A0859.jpg",
+        "media_ratio": "square",
+        "heading": "You've already invested in their game.",
+        "text": "<p>Your athlete practices.</p><p>They train.</p><p>They play AAU.</p><p>They go to camps.</p><p>They watch basketball.</p><p><strong>The problem usually isn't a lack of effort.</strong></p><p>It's knowing whether all that effort is actually moving them forward.</p><p>What should they be working on between practices?</p><p>Why aren't they getting the minutes they expected?</p><p>What are coaches actually evaluating?</p><p>When should recruiting become a priority?</p><p>What should you be doing as their parent?</p><p><strong>Gamma helps your family replace guesswork with a plan.</strong></p>"
+      }
+    },
+    "topics": {
+      "type": "gamma-cards",
+      "settings": {
+        "background": "alt",
+        "heading": "What Gamma helps your family understand",
+        "columns": 3
+      },
       "blocks": {
-        "text_34DmFX": {
-          "type": "text",
-          "name": "t:names.heading",
+        "card_1": {
+          "type": "card",
           "settings": {
-            "text": "<h1><strong>YOU DON'T HAVE TO KNOW EVERYTHING ABOUT BASKETBALL.</strong></h1>",
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "h2",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
+            "title": "Your role as a parent",
+            "text": "<p>Learn how your role evolves as your athlete grows and how your behavior on the sideline, online, and in conversations directly impacts their opportunities.</p>"
+          }
         },
-        "text_LHzeFU": {
-          "type": "text",
-          "name": "t:names.text",
+        "card_2": {
+          "type": "card",
           "settings": {
-            "text": "<p><strong>You just need to know your athlete is headed in the right direction. </strong></p><p>You invest the time. The practices. The trainers. The AAU fees. The travel. The camps.</p><p>But eventually every basketball parent asks the same question:</p><p><strong>Are we actually doing the right things?</strong></p><p>Gamma gives serious basketball families the structure and guidance to understand what matters now, what's missing, and what their athlete should do next.</p><p>Built by professional athlete, National Champion & MVP <strong>Coach Charles Elzie III.</strong></p>",
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "rte",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
+            "title": "Playing time & development",
+            "text": "<p>Understand what coaches actually reward, what may be costing your athlete minutes, and where their development needs more structure.</p>"
+          }
         },
-        "button_qfR8Dj": {
-          "type": "button",
-          "name": "t:names.button",
+        "card_3": {
+          "type": "card",
           "settings": {
-            "label": "START WITH THE FREE PLAYING TIME BLUEPRINT",
-            "link": "https://playingtime.gammabyrhythm.com/gift-page",
-            "open_in_new_tab": false,
-            "style_class": "button",
-            "width": "fit-content",
-            "custom_width": 100,
-            "width_mobile": "fit-content",
-            "custom_width_mobile": 100
-          },
-          "blocks": {}
+            "title": "The recruiting game",
+            "text": "<p>Understand how recruiting actually works -  timelines, coach communication, evaluating offers, and how to navigate the transfer portal without burning bridges.</p>"
+          }
+        },
+        "card_4": {
+          "type": "card",
+          "settings": {
+            "title": "Basketball IQ & mindset",
+            "text": "<p>Learn what separates athletes beyond skill:  decision-making, communication, confidence, discipline, consistency, and coachability.</p>"
+          }
+        },
+        "card_5": {
+          "type": "card",
+          "settings": {
+            "title": "Lifestyle & longevity",
+            "text": "<p>Build the habits that keep your athlete performing long term -  sleep, nutrition, mental health, and off-court professionalism.</p>"
+          }
         }
       },
       "block_order": [
-        "text_34DmFX",
-        "text_LHzeFU",
-        "button_qfR8Dj"
-      ],
-      "name": "t:names.rich_text_section",
+        "card_1",
+        "card_2",
+        "card_3",
+        "card_4",
+        "card_5"
+      ]
+    },
+    "guide": {
+      "type": "gamma-split",
       "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 25,
-        "section_width": "page-width",
-        "section_height": "small",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 48,
-        "padding-block-end": 48
+        "image": "shopify://shop_images/ChatGPT_Image_Nov_1_2025_at_12_30_18_PM.png",
+        "media_side": "right",
+        "media_fit": "contain",
+        "media_ratio": "square",
+        "eyebrow": "Members-only parent resource",
+        "heading": "The Parent Guide",
+        "text": "<p><strong>Know how to support the athlete: without trying to become the coach.</strong></p><p>Built with Coach Charles from the perspective of an athlete who has navigated playing time, college basketball, recruiting, transfers, championships, and the professional level.</p><p><strong>Inside the Guide:</strong></p><p><strong>YOUR ROLE</strong><br/>Know when to push, support, step back, and speak up.</p><p><strong>COACH COMMUNICATION</strong><br/>Understand what helps your athlete and what can hurt their opportunities.</p><p><strong>RECRUITING + OPPORTUNITY</strong><br/>Navigate timelines, college coaches, offers, social media, and next-level decisions.</p><p><strong>$249 · GAMMA MEMBERS ONLY</strong></p>",
+        "button_1_label": "Access the Parent Guide",
+        "button_1_link": "https://www.skool.com/gamma-academy-gxr/classroom/59eb8e05?md=7dbb01ab7eb140a48e68d2a2135b4f45"
       }
     },
-    "main": {
-      "type": "main-page",
+    "quote": {
+      "type": "gamma-cta",
+      "settings": {
+        "background": "default",
+        "layout": "quote",
+        "heading": "\"Your behavior is your athlete's background check.\"",
+        "attribution": "Coach Charles",
+        "attribution_link": "/pages/pro-journey"
+      }
+    },
+    "next": {
+      "type": "gamma-cards",
+      "settings": {
+        "background": "alt",
+        "heading": "Ready to give your athlete a clearer path?",
+        "intro": "<p>Start inside the Gamma system. Build from there.</p>",
+        "columns": 2
+      },
       "blocks": {
-        "page-content": {
-          "type": "page-content",
-          "settings": {},
-          "blocks": {}
+        "card_1": {
+          "type": "card",
+          "settings": {
+            "label": "Start the journey",
+            "title": "Gamma Academy",
+            "price": "$29/month",
+            "text": "<p>Give your athlete a structured system for the hours between practices: basketball IQ, daily standards, at-home development, mindset, accountability, and live mentorship.</p>",
+            "button_1_label": "Join Gamma Academy",
+            "button_1_link": "https://www.skool.com/gamma-academy-gxr/about"
+          }
+        },
+        "card_2": {
+          "type": "card",
+          "settings": {
+            "label": "Already a Gamma family?",
+            "title": "The Parent Guide",
+            "price": "$249",
+            "text": "<p>A deeper roadmap built specifically for parents navigating athlete development, playing time, recruiting, coach communication, opportunities, and the decisions that come with the journey.</p><p><strong>Available exclusively to Gamma Academy + Athlete Blueprint families.</strong></p>",
+            "button_1_label": "Access the Parent Guide",
+            "button_1_link": "https://www.skool.com/gamma-academy-gxr/classroom/59eb8e05?md=7dbb01ab7eb140a48e68d2a2135b4f45"
+          }
         }
       },
       "block_order": [
-        "page-content"
-      ],
-      "disabled": true,
-      "settings": {
-        "content_direction": "column",
-        "gap": 32,
-        "color_scheme": "",
-        "padding-block-start": 40,
-        "padding-block-end": 80
-      }
-    },
-    "media_with_content_Xqja6K": {
-      "type": "media-with-content",
-      "blocks": {
-        "media": {
-          "type": "_media-without-appearance",
-          "disabled": true,
-          "static": true,
-          "settings": {
-            "media_type": "image",
-            "image": "shopify://shop_images/ChatGPT_Image_Nov_1_2025_at_12_30_18_PM.png",
-            "link": "",
-            "video_loop": true,
-            "video_autoplay": false,
-            "image_position": "contain",
-            "video_position": "cover"
-          },
-          "blocks": {}
-        },
-        "content": {
-          "type": "_content-without-appearance",
-          "static": true,
-          "settings": {
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "space-between",
-            "gap": 24
-          },
-          "blocks": {
-            "text_yzHrd4": {
-              "type": "text",
-              "name": "t:names.caption",
-              "settings": {
-                "text": "",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h5",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "group_UH8yPF": {
-              "type": "group",
-              "settings": {
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 12,
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "link": "",
-                "open_in_new_tab": false,
-                "placeholder": "",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "text_eCj8Vf": {
-                  "type": "text",
-                  "name": "t:names.heading",
-                  "settings": {
-                    "text": "<p>YOU'VE ALREADY INVESTED IN THEIR GAME.</p>",
-                    "width": "fit-content",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "h3",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                },
-                "text_FyCyaC": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Your athlete practices.</p><p>They train.</p><p>They play AAU.</p><p>They go to camps.</p><p>They watch basketball.</p><p><strong>The problem usually isn't a lack of effort.</strong></p><p>It's knowing whether all that effort is actually moving them forward.</p><p>What should they be working on between practices?</p><p>Why aren't they getting the minutes they expected?</p><p>What are coaches actually evaluating?</p><p>When should recruiting become a priority?</p><p>What should you be doing as their parent?</p><p><strong>Gamma helps your family replace guesswork with a plan.</strong></p>",
-                    "width": "fit-content",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_eCj8Vf",
-                "text_FyCyaC"
-              ]
-            }
-          },
-          "block_order": [
-            "text_yzHrd4",
-            "group_UH8yPF"
-          ]
-        }
-      },
-      "name": "t:names.editorial",
-      "settings": {
-        "media_position": "left",
-        "media_width": "medium",
-        "media_height": "60svh",
-        "section_width": "full-width",
-        "extend_media": true,
-        "color_scheme": "scheme-4",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
-    "section_cd9t8n": {
-      "type": "section",
-      "blocks": {
-        "text_YYyTLP": {
-          "type": "text",
-          "settings": {
-            "text": "<p><strong>WHAT GAMMA HELPS YOUR FAMILY UNDERSTAND</strong></p>",
-            "width": "100%",
-            "max_width": "narrow",
-            "alignment": "center",
-            "type_preset": "h2",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "text_YYyTLP"
-      ],
-      "name": "t:names.pull_quote",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 64,
-        "padding-block-end": 0
-      }
-    },
-    "section_eQpt9a": {
-      "type": "section",
-      "blocks": {
-        "group_UmkNhz": {
-          "type": "group",
-          "name": "t:names.column",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "gap": 8,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 10,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "text_XfzGbb": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<p><strong>YOUR ROLE AS A PARENT</strong></p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_pazyxn": {
-              "type": "text",
-              "name": "t:names.description",
-              "settings": {
-                "text": "<p>Learn how your role evolves as your athlete grows and how your behavior on the sideline, online, and in conversations directly impacts their opportunities.</p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_XfzGbb",
-            "text_pazyxn"
-          ]
-        },
-        "group_rWUTxM": {
-          "type": "group",
-          "name": "t:names.column",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "gap": 8,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 10,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "text_4XEPJQ": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<p><strong>PLAYING TIME & DEVELOPMENT</strong></p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_YcUqH4": {
-              "type": "text",
-              "name": "t:names.description",
-              "settings": {
-                "text": "<p>Understand what coaches actually reward, what may be costing your athlete minutes, and where their development needs more structure.</p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_4XEPJQ",
-            "text_YcUqH4"
-          ]
-        },
-        "group_qacQHV": {
-          "type": "group",
-          "name": "t:names.column",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "gap": 8,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 10,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "text_QiJ979": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<p><strong>THE RECRUITING GAME</strong></p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_4qKzmL": {
-              "type": "text",
-              "name": "t:names.description",
-              "settings": {
-                "text": "<p>Understand how recruiting actually works -  timelines, coach communication, evaluating offers, and how to navigate the transfer portal without burning bridges.</p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_QiJ979",
-            "text_4qKzmL"
-          ]
-        },
-        "group_mnhEe8": {
-          "type": "group",
-          "name": "t:names.column",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "gap": 8,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 10,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "text_rVzVdY": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<p><strong>BASKETBALL IQ & MINDSET</strong></p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_7AM7Mh": {
-              "type": "text",
-              "name": "t:names.description",
-              "settings": {
-                "text": "<p>Learn what separates athletes beyond skill:  decision-making, communication, confidence, discipline, consistency, and coachability.</p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_rVzVdY",
-            "text_7AM7Mh"
-          ]
-        },
-        "group_JXechY": {
-          "type": "group",
-          "name": "t:names.column",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "gap": 8,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 10,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "text_WTeqyU": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<p><strong>LIFESTYLE & LONGEVITY</strong></p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_c7BkGb": {
-              "type": "text",
-              "name": "t:names.description",
-              "settings": {
-                "text": "<p>Build the habits that keep your athlete performing long term -  sleep, nutrition, mental health, and off-court professionalism.</p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_WTeqyU",
-            "text_c7BkGb"
-          ]
-        }
-      },
-      "block_order": [
-        "group_UmkNhz",
-        "group_rWUTxM",
-        "group_qacQHV",
-        "group_mnhEe8",
-        "group_JXechY"
-      ],
-      "name": "t:names.multicolumn",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "flex-start",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 48,
-        "padding-block-end": 48
-      }
-    },
-    "media_with_content_t4HwF7": {
-      "type": "media-with-content",
-      "blocks": {
-        "media": {
-          "type": "_media-without-appearance",
-          "static": true,
-          "settings": {
-            "media_type": "image",
-            "image": "shopify://shop_images/ChatGPT_Image_Nov_1_2025_at_12_30_18_PM.png",
-            "link": "",
-            "video_loop": true,
-            "video_autoplay": false,
-            "image_position": "cover",
-            "video_position": "cover"
-          },
-          "blocks": {}
-        },
-        "content": {
-          "type": "_content-without-appearance",
-          "static": true,
-          "settings": {
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "space-between",
-            "gap": 24
-          },
-          "blocks": {
-            "text_Y38VQf": {
-              "type": "text",
-              "name": "t:names.caption",
-              "settings": {
-                "text": "<p>MEMBERS-ONLY PARENT RESOURCE</p>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h6",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "group_xrFypK": {
-              "type": "group",
-              "settings": {
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 12,
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "link": "",
-                "open_in_new_tab": false,
-                "placeholder": "",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "text_xjJnit": {
-                  "type": "text",
-                  "name": "t:names.heading",
-                  "settings": {
-                    "text": "<p>THE PARENT GUIDE:</p>",
-                    "width": "fit-content",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "h3",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                },
-                "text_hbbJrJ": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p><strong>Know how to support the athlete: without trying to become the coach.</strong></p><p>Built with Coach Charles from the perspective of an athlete who has navigated playing time, college basketball, recruiting, transfers, championships, and the professional level.</p><p><strong>Inside the Guide:</strong></p><p><strong>YOUR ROLE</strong><br/>Know when to push, support, step back, and speak up.</p><p><strong>COACH COMMUNICATION</strong><br/>Understand what helps your athlete and what can hurt their opportunities.</p><p><strong>RECRUITING + OPPORTUNITY</strong><br/>Navigate timelines, college coaches, offers, social media, and next-level decisions.</p><p><strong>$249 · GAMMA MEMBERS ONLY</strong></p>",
-                    "width": "fit-content",
-                    "max_width": "narrow",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_xjJnit",
-                "text_hbbJrJ"
-              ]
-            },
-            "button_BabRgB": {
-              "type": "button",
-              "name": "t:names.button",
-              "settings": {
-                "label": "ACCESS THE PARENT GUIDE",
-                "link": "https://www.skool.com/gamma-academy-gxr/classroom/59eb8e05?md=7dbb01ab7eb140a48e68d2a2135b4f45",
-                "open_in_new_tab": false,
-                "style_class": "button",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_Y38VQf",
-            "group_xrFypK",
-            "button_BabRgB"
-          ]
-        }
-      },
-      "name": "t:names.editorial",
-      "settings": {
-        "media_position": "left",
-        "media_width": "medium",
-        "media_height": "60svh",
-        "section_width": "full-width",
-        "extend_media": true,
-        "color_scheme": "scheme-4",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
-    "section_kh4jgX": {
-      "type": "section",
-      "blocks": {
-        "text_7PtXb9": {
-          "type": "text",
-          "settings": {
-            "text": "<p>\"YOUR BEHAVIOR IS YOUR ATHLETE'S BACKGROUND CHECK.\"</p>",
-            "width": "100%",
-            "max_width": "narrow",
-            "alignment": "center",
-            "type_preset": "h2",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "button_BXnXG9": {
-          "type": "button",
-          "settings": {
-            "label": "- COACH CHARLES",
-            "link": "shopify://pages/pro-journey",
-            "open_in_new_tab": false,
-            "style_class": "link",
-            "width": "fit-content",
-            "custom_width": 100,
-            "width_mobile": "fit-content",
-            "custom_width_mobile": 100
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "text_7PtXb9",
-        "button_BXnXG9"
-      ],
-      "name": "t:names.pull_quote",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 64,
-        "padding-block-end": 64
-      }
-    },
-    "divider_UM3h7n": {
-      "type": "divider",
-      "name": "t:names.divider_section",
-      "settings": {
-        "color_scheme": "",
-        "section_width": "full-width",
-        "thickness": 1,
-        "corner_radius": "square",
-        "width_percent": 100,
-        "alignment_horizontal": "center",
-        "padding-block-start": 16,
-        "padding-block-end": 16
-      }
-    },
-    "section_f37EK7": {
-      "type": "section",
-      "blocks": {
-        "text_K8UtAF": {
-          "type": "text",
-          "name": "t:names.heading",
-          "settings": {
-            "text": "<p><strong>READY TO GIVE YOUR ATHLETE A CLEARER PATH?</strong></p>",
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "h3",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "text_iQXaWE": {
-          "type": "text",
-          "name": "t:names.text",
-          "settings": {
-            "text": "<p>Start inside the Gamma system. Build from there.</p><p><strong>START THE JOURNEY</strong></p><p><strong>GAMMA ACADEMY - $29/MONTH</strong></p><p>Give your athlete a structured system for the hours between practices: basketball IQ, daily standards, at-home development, mindset, accountability, and live mentorship.</p>",
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "rte",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "button_wf6ziB": {
-          "type": "button",
-          "name": "t:names.button",
-          "settings": {
-            "label": "JOIN GAMMA ACADEMY",
-            "link": "https://www.skool.com/gamma-academy-gxr/about",
-            "open_in_new_tab": false,
-            "style_class": "button",
-            "width": "fit-content",
-            "custom_width": 100,
-            "width_mobile": "fit-content",
-            "custom_width_mobile": 100
-          },
-          "blocks": {}
-        },
-        "text_VQ3XwP": {
-          "type": "text",
-          "name": "t:names.text",
-          "settings": {
-            "text": "<p><strong>ALREADY A GAMMA FAMILY?</strong></p><p><strong>THE PARENT GUIDE - $249</strong></p><p>A deeper roadmap built specifically for parents navigating athlete development, playing time, recruiting, coach communication, opportunities, and the decisions that come with the journey.</p><p><strong>Available exclusively to Gamma Academy + Athlete Blueprint families.</strong></p>",
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "rte",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "button_w6QjBi": {
-          "type": "button",
-          "name": "t:names.button",
-          "settings": {
-            "label": "ACCESS THE PARENT GUIDE",
-            "link": "https://www.skool.com/gamma-academy-gxr/classroom/59eb8e05?md=7dbb01ab7eb140a48e68d2a2135b4f45",
-            "open_in_new_tab": false,
-            "style_class": "button",
-            "width": "fit-content",
-            "custom_width": 100,
-            "width_mobile": "fit-content",
-            "custom_width_mobile": 100
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "text_K8UtAF",
-        "text_iQXaWE",
-        "button_wf6ziB",
-        "text_VQ3XwP",
-        "button_w6QjBi"
-      ],
-      "name": "t:names.rich_text_section",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 25,
-        "section_width": "page-width",
-        "section_height": "small",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 48,
-        "padding-block-end": 100
-      }
+        "card_1",
+        "card_2"
+      ]
     }
   },
   "order": [
-    "section_VdXqrG",
-    "main",
-    "media_with_content_Xqja6K",
-    "section_cd9t8n",
-    "section_eQpt9a",
-    "media_with_content_t4HwF7",
-    "section_kh4jgX",
-    "divider_UM3h7n",
-    "section_f37EK7"
+    "hero",
+    "invested",
+    "topics",
+    "guide",
+    "quote",
+    "next"
   ]
 }

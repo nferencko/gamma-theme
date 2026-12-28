@@ -1,0 +1,108 @@
+{% comment %}
+  Section contract.
+  Gamma footer: brand column with social links, up to four link columns, an email signup
+  (Shopify customer form, tagged newsletter) and the shop's policy links.
+  @example
+  <!-- Footer group on every page -->
+{% endcomment %}
+<footer class="g g-footer" id="g-footer">
+  <div class="g__wrap">
+    <div class="g-footer__cols">
+      <div class="g-footer__brand">
+        <p class="g-footer__name">{{ section.settings.brand_name | escape }}</p>
+        {%- if section.settings.tagline != blank -%}
+          <div class="g__rte g__mute">{{ section.settings.tagline }}</div>
+        {%- endif -%}
+        {%- if section.settings.social != blank -%}
+          <div class="g-footer__social">{{ section.settings.social | remove: '<p>' | remove: '</p>' }}</div>
+        {%- endif -%}
+      </div>
+      {%- for block in section.blocks -%}
+        <nav aria-label="{{ block.settings.heading | escape }}" {{ block.shopify_attributes }}>
+          <h4>{{ block.settings.heading | escape }}</h4>
+          <div class="g__rte">{{ block.settings.links }}</div>
+        </nav>
+      {%- endfor -%}
+    </div>
+
+    {%- if section.settings.show_signup -%}
+      <div class="g-footer__signup">
+        <div>
+          <h4>{{ section.settings.signup_heading | escape }}</h4>
+          {%- if section.settings.signup_text != blank -%}
+            <div class="g__rte g__mute">{{ section.settings.signup_text }}</div>
+          {%- endif -%}
+        </div>
+        <div>
+          {%- form 'customer', id: 'g-footer-signup' -%}
+            <input type="hidden" name="contact[tags]" value="newsletter, footer-signup">
+            {%- if form.posted_successfully? -%}
+              <p class="g-footer__ok" role="status">
+                {{ section.settings.success_text | escape }}
+                {%- if section.settings.success_link != blank -%}
+                  <br><a href="{{ section.settings.success_link }}">{{ section.settings.success_link_label | escape }}</a>
+                {%- endif -%}
+              </p>
+            {%- else -%}
+              <div class="g-footer__form">
+                <label class="visually-hidden" for="g-footer-email">Email</label>
+                <input
+                  type="email"
+                  id="g-footer-email"
+                  name="contact[email]"
+                  placeholder="Your email"
+                  autocomplete="email"
+                  required
+                >
+                <button type="submit" class="g__btn">Subscribe</button>
+              </div>
+              {%- if form.errors -%}
+                <p class="g__mute" role="alert">{{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}</p>
+              {%- endif -%}
+              <p class="g__mute" style="font-size:13px;margin-top:8px">Unsubscribe anytime.</p>
+            {%- endif -%}
+          {%- endform -%}
+        </div>
+      </div>
+    {%- endif -%}
+
+    <div class="g-footer__legal">
+      <span>© {{ 'now' | date: '%Y' }} {{ section.settings.brand_name | escape }}</span>
+      {%- for policy in shop.policies -%}
+        <a href="{{ policy.url }}">{{ policy.title | escape }}</a>
+      {%- endfor -%}
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Gamma: footer",
+  "tag": "div",
+  "class": "gamma-section",
+  "settings": [
+    { "type": "text", "id": "brand_name", "label": "Brand name", "default": "Gamma By Rhythm" },
+    { "type": "richtext", "id": "tagline", "label": "Tagline" },
+    { "type": "richtext", "id": "social", "label": "Social links", "info": "Write each network name and link it" },
+    { "type": "header", "content": "Email signup" },
+    { "type": "checkbox", "id": "show_signup", "label": "Show email signup", "default": true },
+    { "type": "text", "id": "signup_heading", "label": "Heading", "default": "Get the Playing Time Blueprint" },
+    { "type": "richtext", "id": "signup_text", "label": "Text" },
+    { "type": "text", "id": "success_text", "label": "Message after signing up", "default": "You're in. Here's your free blueprint:" },
+    { "type": "text", "id": "success_link_label", "label": "Link label after signing up", "default": "Get the Playing Time Blueprint →" },
+    { "type": "url", "id": "success_link", "label": "Link after signing up" }
+  ],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "Link column",
+      "settings": [
+        { "type": "text", "id": "heading", "label": "Heading", "default": "Links" },
+        { "type": "richtext", "id": "links", "label": "Links", "info": "One link per line" }
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [{ "name": "Gamma: footer" }]
+}
+{% endschema %}

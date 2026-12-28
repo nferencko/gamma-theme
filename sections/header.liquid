@@ -65,6 +65,11 @@
   endcapture
 
   capture actions
+    # Gamma: always-visible call-to-action button, styled in assets/gamma.css
+    if section.settings.cta_label != blank and section.settings.cta_link != blank
+      assign cta_text = section.settings.cta_label | escape
+      echo '<a class="g-header-cta" href="' | append: section.settings.cta_link | append: '">' | append: cta_text | append: '</a>'
+    endif
     render 'header-actions', customer_account_menu: section.settings.customer_account_menu, display_style: section.settings.actions_display_style, section: section
   endcapture
 
@@ -1453,6 +1458,21 @@
       "step": 0.5,
       "unit": "px",
       "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Call-to-action button"
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "Button label",
+      "info": "Always visible in the header. Leave empty to hide."
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "Button link"
     },
     {
       "type": "header",

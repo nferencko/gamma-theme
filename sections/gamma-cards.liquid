@@ -1,0 +1,136 @@
+{% comment %}
+  Section contract.
+  Gamma cards: a heading and a grid of cards. Each card can carry a photo, label, title, price,
+  short text, "Best for" / "Includes" lines and up to two buttons, or link as a whole.
+  @example
+  <!-- Program options, coaching packages, page hubs, journey timeline, topic lists -->
+{% endcomment %}
+{%- liquid
+  assign cols = section.settings.columns | default: 3
+  if section.blocks.size < cols and section.blocks.size > 0
+    assign cols = section.blocks.size
+  endif
+  assign img_sizes = '(min-width: 1000px) 33vw, (min-width: 640px) 50vw, 100vw'
+-%}
+<section
+  class="g g--{{ section.settings.background }}"
+  {% if section.settings.anchor != blank %}id="{{ section.settings.anchor | handleize }}"{% endif %}
+>
+  <div class="g__wrap">
+    {%- if section.settings.eyebrow != blank or section.settings.heading != blank or section.settings.intro != blank -%}
+      <div class="g__intro{% if section.settings.center %} g__center{% endif %}">
+        {%- if section.settings.eyebrow != blank -%}
+          <span class="g__eyebrow">{{ section.settings.eyebrow | escape }}</span>
+        {%- endif -%}
+        {%- if section.settings.heading != blank -%}
+          <h2>{{ section.settings.heading }}</h2>
+        {%- endif -%}
+        {%- if section.settings.intro != blank -%}
+          <div class="g__lead">{{ section.settings.intro }}</div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    <div class="g-cards" style="--g-cols: {{ cols }};">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign b = block.settings
+          assign tag = 'div'
+          if b.card_link != blank and b.button_1_label == blank and b.button_2_label == blank
+            assign tag = 'a'
+          endif
+        -%}
+        <{{ tag }}
+          class="g-card"
+          {% if tag == 'a' %}href="{{ b.card_link }}"{% endif %}
+          {% if b.anchor != blank %}id="{{ b.anchor | handleize }}"{% endif %}
+          {{ block.shopify_attributes }}
+        >
+          {%- if b.image != blank -%}
+            <div class="g__media{% if b.media_fit == 'contain' %} g__media--contain{% endif %}">
+              {{ b.image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '300, 450, 600, 900', sizes: img_sizes, alt: b.image.alt | escape }}
+            </div>
+          {%- endif -%}
+          {%- if b.label != blank -%}<span class="g-card__label">{{ b.label | escape }}</span>{%- endif -%}
+          {%- if b.title != blank -%}<h3>{{ b.title }}</h3>{%- endif -%}
+          {%- if b.price != blank -%}<span class="g-card__price">{{ b.price | escape }}</span>{%- endif -%}
+          {%- if b.meta != blank -%}<span class="g-card__meta">{{ b.meta | escape }}</span>{%- endif -%}
+          {%- if b.lead != blank -%}<p class="g-card__lead">{{ b.lead | escape }}</p>{%- endif -%}
+          {%- if b.text != blank -%}<div class="g__rte g__mute">{{ b.text }}</div>{%- endif -%}
+          {%- if b.best_for != blank -%}<p class="g-card__fact"><b>Best for:</b> {{ b.best_for | escape }}</p>{%- endif -%}
+          {%- if b.includes != blank -%}<p class="g-card__fact"><b>Includes:</b> {{ b.includes | escape }}</p>{%- endif -%}
+          {%- if tag == 'div' -%}{% render 'gamma-buttons', s: b %}{%- endif -%}
+        </{{ tag }}>
+      {%- endfor -%}
+    </div>
+
+    {% render 'gamma-buttons', s: section.settings, class: 'g__center' %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Gamma: cards",
+  "tag": "div",
+  "class": "gamma-section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "background",
+      "label": "Background",
+      "options": [
+        { "value": "default", "label": "Black" },
+        { "value": "alt", "label": "Dark grey" }
+      ],
+      "default": "default"
+    },
+    { "type": "text", "id": "eyebrow", "label": "Small label above heading" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Heading" },
+    { "type": "richtext", "id": "intro", "label": "Intro text" },
+    { "type": "checkbox", "id": "center", "label": "Center the heading", "default": false },
+    { "type": "range", "id": "columns", "label": "Cards per row on computers", "min": 2, "max": 4, "step": 1, "default": 3 },
+    { "type": "header", "content": "Buttons under the cards" },
+    { "type": "text", "id": "button_1_label", "label": "Main button label" },
+    { "type": "url", "id": "button_1_link", "label": "Main button link" },
+    { "type": "text", "id": "button_2_label", "label": "Second button label" },
+    { "type": "url", "id": "button_2_link", "label": "Second button link" },
+    { "type": "text", "id": "anchor", "label": "Anchor name", "info": "Lets a link jump here, e.g. #options" }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Card",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Photo" },
+        {
+          "type": "select",
+          "id": "media_fit",
+          "label": "Photo fit",
+          "options": [
+            { "value": "cover", "label": "Fill the box" },
+            { "value": "contain", "label": "Show whole photo" }
+          ],
+          "default": "cover"
+        },
+        { "type": "text", "id": "label", "label": "Small label", "info": "e.g. 01 · Mental performance" },
+        { "type": "inline_richtext", "id": "title", "label": "Title", "default": "Card title" },
+        { "type": "text", "id": "price", "label": "Price" },
+        { "type": "text", "id": "meta", "label": "Detail line", "info": "e.g. 45-minute private virtual coaching" },
+        { "type": "text", "id": "lead", "label": "Bold line" },
+        { "type": "richtext", "id": "text", "label": "Text" },
+        { "type": "text", "id": "best_for", "label": "Best for" },
+        { "type": "text", "id": "includes", "label": "Includes" },
+        { "type": "text", "id": "button_1_label", "label": "Main button label" },
+        { "type": "url", "id": "button_1_link", "label": "Main button link" },
+        { "type": "text", "id": "button_2_label", "label": "Second button label" },
+        { "type": "url", "id": "button_2_link", "label": "Second button link" },
+        { "type": "url", "id": "card_link", "label": "Link for the whole card", "info": "Used only when the card has no buttons" },
+        { "type": "text", "id": "anchor", "label": "Anchor name", "info": "Lets a menu link jump to this card, e.g. #team" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Gamma: cards", "blocks": [{ "type": "card" }, { "type": "card" }, { "type": "card" }] }
+  ]
+}
+{% endschema %}

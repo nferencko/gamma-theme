@@ -1,0 +1,90 @@
+{% comment %}
+  Section contract.
+  Gamma page hero: full-bleed photo or looping video with a headline, short text and up to two buttons.
+  "Plain" style drops the media for a compact page header.
+  @example
+  <!-- Top of the homepage (large, video) or of any Gamma page (medium or plain) -->
+{% endcomment %}
+{%- liquid
+  assign style = section.settings.style
+  assign has_media = false
+  if section.settings.video != blank or section.settings.image != blank
+    assign has_media = true
+  endif
+  if has_media == false
+    assign style = 'plain'
+  endif
+-%}
+<section
+  class="g g-hero g-hero--{{ style }}"
+  {% if section.settings.anchor != blank %}id="{{ section.settings.anchor | handleize }}"{% endif %}
+  style="--g-overlay: {{ section.settings.overlay | divided_by: 100.0 }};"
+>
+  {%- if style != 'plain' -%}
+    <div class="g-hero__bg">
+      {%- if section.settings.video != blank -%}
+        {{ section.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, image_size: '1920x' }}
+      {%- else -%}
+        {%- liquid
+          assign hero_loading = 'lazy'
+          assign hero_priority = 'auto'
+          if section.index <= 2
+            assign hero_loading = 'eager'
+            assign hero_priority = 'high'
+          endif
+        -%}
+        {{
+          section.settings.image
+          | image_url: width: 2400
+          | image_tag: loading: hero_loading, fetchpriority: hero_priority, widths: '600, 900, 1200, 1600, 2000, 2400', sizes: '100vw', alt: ''
+        }}
+      {%- endif -%}
+    </div>
+  {%- endif -%}
+  <div class="g__wrap g-hero__body">
+    {%- if section.settings.eyebrow != blank -%}
+      <span class="g__eyebrow">{{ section.settings.eyebrow | escape }}</span>
+    {%- endif -%}
+    {%- if section.settings.heading != blank -%}
+      <h1>{{ section.settings.heading }}</h1>
+    {%- endif -%}
+    {%- if section.settings.text != blank -%}
+      <div class="g__lead">{{ section.settings.text }}</div>
+    {%- endif -%}
+    {% render 'gamma-buttons', s: section.settings %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Gamma: hero",
+  "tag": "div",
+  "class": "gamma-section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "style",
+      "label": "Size",
+      "options": [
+        { "value": "large", "label": "Large (homepage)" },
+        { "value": "medium", "label": "Medium (page top)" },
+        { "value": "plain", "label": "Plain, no photo" }
+      ],
+      "default": "medium"
+    },
+    { "type": "image_picker", "id": "image", "label": "Background photo" },
+    { "type": "video", "id": "video", "label": "Background video", "info": "Plays muted on a loop. Used instead of the photo when set." },
+    { "type": "range", "id": "overlay", "label": "Darken photo", "min": 0, "max": 90, "step": 5, "unit": "%", "default": 45 },
+    { "type": "text", "id": "eyebrow", "label": "Small label above headline" },
+    { "type": "inline_richtext", "id": "heading", "label": "Headline", "default": "Headline" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "header", "content": "Buttons" },
+    { "type": "text", "id": "button_1_label", "label": "Main button label" },
+    { "type": "url", "id": "button_1_link", "label": "Main button link" },
+    { "type": "text", "id": "button_2_label", "label": "Second button label" },
+    { "type": "url", "id": "button_2_link", "label": "Second button link" },
+    { "type": "text", "id": "anchor", "label": "Anchor name", "info": "Lets a link jump here, e.g. #top" }
+  ],
+  "presets": [{ "name": "Gamma: hero" }]
+}
+{% endschema %}

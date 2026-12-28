@@ -1,0 +1,58 @@
+{% doc %}
+  Renders the media box for Gamma sections: a YouTube/Vimeo embed, an uploaded video, or an image,
+  in that order of preference. Renders nothing when no media is set.
+
+  @param {object} s - Settings with optional video_url, video, image, media_fit, media_ratio
+  @param {string} [sizes] - The image sizes attribute
+  @param {string} [alt] - Fallback alt text for the image
+
+  @example
+  {% render 'gamma-media', s: section.settings, sizes: '(min-width: 800px) 50vw, 100vw' %}
+{% enddoc %}
+{%- liquid
+  assign ratio_class = ''
+  case s.media_ratio
+    when 'wide'
+      assign ratio_class = ' g__media--wide'
+    when 'square'
+      assign ratio_class = ' g__media--square'
+  endcase
+  if s.media_fit == 'contain'
+    assign ratio_class = ratio_class | append: ' g__media--contain'
+  endif
+  assign img_sizes = sizes | default: '(min-width: 800px) 50vw, 100vw'
+  assign img_alt = s.image.alt | default: alt | default: ''
+-%}
+{%- if s.video_url != blank -%}
+  <div class="g__media g__media--wide">
+    {%- if s.video_url.type == 'youtube' -%}
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/{{ s.video_url.id }}?rel=0"
+        title="{{ s.heading | default: alt | default: 'Video' | escape }}"
+        loading="lazy"
+        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+    {%- else -%}
+      <iframe
+        src="https://player.vimeo.com/video/{{ s.video_url.id }}"
+        title="{{ s.heading | default: alt | default: 'Video' | escape }}"
+        loading="lazy"
+        allow="fullscreen; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    {%- endif -%}
+  </div>
+{%- elsif s.video != blank -%}
+  <div class="g__media{{ ratio_class }}">
+    {{ s.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, image_size: '1200x' }}
+  </div>
+{%- elsif s.image != blank -%}
+  <div class="g__media{{ ratio_class }}">
+    {{
+      s.image
+      | image_url: width: 1600
+      | image_tag: loading: 'lazy', widths: '400, 600, 800, 1000, 1200, 1600', sizes: img_sizes, alt: img_alt
+    }}
+  </div>
+{%- endif -%}
