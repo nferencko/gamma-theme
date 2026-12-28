@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "type": "header",
   "name": "Header",
@@ -7,7 +16,6 @@
       "blocks": {
         "header-logo": {
           "type": "_header-logo",
-          "disabled": true,
           "static": true,
           "settings": {
             "hide_logo_on_home_page": true,
@@ -60,6 +68,8 @@
         "divider_width": 0,
         "divider_size": "page-width",
         "border_width": 0,
+        "cta_label": "",
+        "cta_link": "",
         "actions_display_style": "icon",
         "actions_font_size": "0.875rem",
         "actions_font": "body",
@@ -72,9 +82,7 @@
         "enable_transparent_header_product": true,
         "product_color_scheme": "default",
         "enable_transparent_header_collection": false,
-        "collection_color_scheme": "default",
-        "cta_label": "Book a session",
-        "cta_link": "/pages/book-1-1-call"
+        "collection_color_scheme": "default"
       }
     }
   },
