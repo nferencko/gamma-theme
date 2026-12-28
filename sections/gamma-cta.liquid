@@ -6,7 +6,7 @@
   <!-- "Start free" band at the bottom of pages, Coach Charles quotes -->
 {% endcomment %}
 <section
-  class="g g--{{ section.settings.background }}"
+  class="g g--{{ section.settings.background }}{% if section.settings.tight_bottom %} g--tight-bottom{% endif %}"
   {% if section.settings.anchor != blank %}id="{{ section.settings.anchor | handleize }}"{% endif %}
 >
   <div class="g__wrap g__center">
@@ -40,6 +40,7 @@
   "tag": "div",
   "class": "gamma-section",
   "settings": [
+    { "type": "checkbox", "id": "tight_bottom", "label": "Less space below", "info": "Use when this sits at the top of a page, right above the page heading", "default": false },
     {
       "type": "select",
       "id": "background",

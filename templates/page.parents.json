@@ -91,6 +91,7 @@
       "settings": {
         "background": "default",
         "layout": "quote",
+        "tight_bottom": true,
         "heading": "\"Your behavior is your athlete's background check.\"",
         "attribution": "Coach Charles",
         "attribution_link": "/pages/pro-journey"
@@ -135,11 +136,11 @@
     }
   },
   "order": [
+    "quote",
     "hero",
     "invested",
     "topics",
     "guide",
-    "quote",
     "next"
   ]
 }
